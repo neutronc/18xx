@@ -27,6 +27,19 @@ Trade-off: you must remember to commit from `~/18xx-docs/`, not from the code re
 
 ---
 
+## ADR-002 — Privates are always player-owned in 1862 USA & Canada
+
+- **Date:** 2026-06-22
+- **Status:** ACCEPTED
+
+**Context.** The engine's private ability system supports `owner_type: 'player'` or `owner_type: 'corporation'`. In many 18xx titles corporations can purchase privates, so `'corporation'` is a common value. The 1862 rules state explicitly: "Privatbahnen sind unverkäuflich" — privates cannot be sold. No corporation can ever own a private.
+
+**Decision.** All private ability entries in `g_1862_usa_canada/entities.rb` must use `owner_type: 'player'`. The `BuyCompany` step was deliberately removed from the OR step stack for the same reason. `owner_type: 'corporation'` is never correct for any private in this game.
+
+**Consequences.** Any reviewer suggestion or future edit that sets `owner_type: 'corporation'` on a 1862 private ability must be rejected. When stacked branches (pC–pH) are rebased after pB merges, verify all private abilities carry `owner_type: 'player'`.
+
+---
+
 ## How to add a new ADR
 
 1. Pick the next available ID (e.g. `ADR-002`).

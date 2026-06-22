@@ -76,3 +76,42 @@ puts result == expected ? "PASS" : "FAIL: got #{result.inspect}"
 - Prefer `g.corporation_by_id`, `g.player_by_id`, `g.depot.upcoming`
 - Never `puts` / `pp` for debug — only the final `PASS`/`FAIL` line
 - If setup requires tile placement, classify as Browser and skip the IRB block
+
+---
+
+## Debugging Protocol — Hard-Won Lessons
+
+### Map/rendering not working? Validate data first, not JS.
+
+**Incident (2026-06-07, 1853 Phase A):** `/map/1853` showed "Loading game..." then a snabbdom
+`Object is not extensible` error. Three hours were spent investigating Opal bundle loading,
+`game_class_loader` internals, `Engine.game_by_title` caching, and JS compilation — none of
+which was the cause.
+
+**Actual causes (both fixable in under 5 minutes):**
+1. Grid holes in `map.rb` — hex coordinates with wrong parity (`G7` should be `G8`), and
+   missing interior hexes (`N7`, `N15`, `J5`, `J23`). The engine creates empty hex objects
+   for holes, which the renderer chokes on.
+2. Unknown terrain type `:himalaya` in `upgrade.rb` — the terrain lookup hash had no entry
+   for `:himalaya`, so it returned `nil`, which snabbdom received as a vnode child and crashed.
+
+**Rule: before touching JS or Opal, run these two checks:**
+
+```ruby
+# 1. Grid completeness — find holes by row
+by_row = g.hexes.group_by { |h| h.id[0] }
+('A'..'Z').each do |row|
+  next unless by_row[row]
+  cols = by_row[row].map { |h| h.id[1..].to_i }.sort
+  parity = cols.first % 2
+  missing = (cols.min..cols.max).select { |c| c % 2 == parity } - cols
+  puts "Row #{row}: MISSING #{missing.join(' ')}" unless missing.empty?
+end
+
+# 2. Unknown terrain types
+terrains = g.hexes.flat_map { |h| h.tile.upgrades }.flat_map(&:terrains).uniq
+known = %i[mountain himalaya river hill water swamp desert lake cow_skull wall forest mine]
+puts "Unknown terrains: #{(terrains - known).inspect}"
+```
+
+Run both before any other diagnosis when a map page fails to render.

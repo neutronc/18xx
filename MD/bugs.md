@@ -14,12 +14,86 @@ Do not delete entries — the history is the value.
 ## Summary
 
 ```
-Open: 0   Fixed: 12   Won't fix: 0   Total: 12
+Open: 0   Fixed: 18   Won't fix: 0   Total: 18
 ```
 
 ---
 
 ## Open
+
+### BUG-018 — No SLC bonus marker visible on G9 for CPR/UP
+
+- **Date:** 2026-06-02
+- **Status:** FIXED 2026-06-02 `1862_usa_canada_pH_slc_mechanics`
+- **Severity:** MEDIUM — cosmetic
+
+**Symptom.** After the yellow SLC tile is laid at G9, no bonus markers appeared showing the +50/+30 route bonuses for CPR and UP.
+
+**Root cause.** `slc_yellow_placed!` never placed any icons on G9. No SLC-specific icon SVGs existed.
+
+**Fix.** Created 4 corp-colored SVGs (`SLC_CPR_50`, `SLC_CPR_30`, `SLC_UP_50`, `SLC_UP_30`) in each corp's color. `slc_yellow_placed!` now places the correct pair on `hex.tile` — layer corp gets +50, other gets +30. Icons are sticky so they carry over on future tile upgrades.
+
+---
+
+### BUG-017 — V/P/L/S green tiles could not upgrade to VSPL_B brown
+
+- **Date:** 2026-05-31
+- **Status:** FIXED 2026-06-02 `1862_usa_canada_pH_slc_mechanics`
+- **Severity:** HIGH — all four VSPL cities (B2/D2/G3/I5) blocked from green→brown upgrade
+
+**Symptom.** Green tiles `V_G`, `P_G`, `L_G`, `S_G` could not be upgraded to `VSPL_B` — the engine rejected the upgrade because the individual labels (V/P/L/S) don't match the combined `VSPL_B` label set.
+
+**Root cause.** The engine's `upgrades_to?` label-matching logic requires the destination tile's labels to be a superset of the source tile's labels. `VSPL_B` has four labels; each green tile has only one. No override existed to permit this known merge.
+
+**Fix.** Added `upgrades_to?` override in game.rb: `VSPL_GREEN_TILES = %w[V_G P_G L_G S_G]` — any of these green tiles is allowed to upgrade to `VSPL_B`. The `VSPL_B` → `VSPL_G` gray upgrade is handled by normal color progression.
+
+---
+
+### BUG-016 — Bonus token back-side icon missing bonus amount
+
+- **Date:** 2026-05-31
+- **Status:** FIXED 2026-06-02 `1862_usa_canada_pH_slc_mechanics`
+- **Severity:** LOW — cosmetic
+
+**Symptom.** After choosing permanent bonus, the back-side icon appeared white with colored border (confusing) or didn't appear at all because it was added to `original_tile` instead of the current `hex.tile`.
+
+**Root cause.** Two issues: (1) `update_bonus_icon!` wrote to `hex.original_tile` — on upgraded hexes this is the wrong tile; (2) back-side SVGs had white background with colored border instead of corp-color fill matching the front-side style.
+
+**Fix.** Changed `update_bonus_icon!` to write to both `hex.tile` (current) and `hex.original_tile` (for sticky propagation on future upgrades), and reject from both on removal. Regenerated all 19 back-side SVGs with corp-color filled background, corp abbreviation, `+N` bonus amount, and `/OR` label.
+
+---
+
+### BUG-015 — G3 city name "San Francisco / Sacramento" overlaps bonus token icons
+
+- **Date:** 2026-05-28
+- **Status:** FIXED 2026-05-31 (pG branch #12713)
+- **Severity:** LOW — cosmetic
+
+---
+
+### BUG-014 — C1 (Victoria) hex covers D2 (Portland) bonus token icons
+
+- **Date:** 2026-05-28
+- **Status:** FIXED 2026-05-31 (pG branch #12713)
+- **Severity:** LOW — cosmetic
+
+---
+
+## Resolved
+
+### BUG-013 — CORP_BONUSES V/P/S/L uses C1 (Victoria) instead of D2 (Portland)
+
+- **Date:** 2026-05-28
+- **Status:** FIXED 2026-05-28 e4b82c08d (pF), f17948ef3 (pE), 7043e0b08 (pD), 7861e2ebe (pC)
+- **Severity:** MEDIUM — wrong city shown as Portland bonus target; bonus icons appear on Victoria (town) instead of Portland
+
+**Symptom.** Bonus tokens labelled "Portland" appeared on hex C1 (Victoria, a town) rather than D2 (Portland, a city). Players connecting to Victoria would incorrectly trigger the Portland bonus.
+
+**Root cause.** `CORP_BONUSES` V/P/S/L `hexes:` arrays listed `C1` instead of `D2`. Map location names confirm `'C1' => 'Victoria'` and `'D2' => 'Portland'`.
+
+**Fix.** Replaced `C1` with `D2` in all seven V/P/S/L bonus hex arrays across all PR branches (pC–pF) and the matching spec on pE/pF.
+
+---
 
 ### BUG-012 — Buying a share does not end the player's SR turn
 

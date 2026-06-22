@@ -9,22 +9,25 @@ Branch tag: backtick-wrapped branch name at end of each item line; `?` = branch 
 
 ---
 
-## PR Chain — Open PRs (submitted 2026-05-27)
+## PR Chain — Current State (2026-06-06)
 
 PRs are stacked; each is based on the previous. Do not create new PRs until the chain is clear of review blockers.
 
-| PR | Branch | Content | Reviews |
-|----|--------|---------|---------|
-| #12643 | `1862_usa_canada_p02_group_unlock` | Corp group unlock | Approved (perwestling); 3 ollybh suggestions addressed ✓ |
-| #12696 | `1862_usa_canada_pA_game_fixes` | Game fixes + phase-gated tile-lay budget | None |
-| #12697 | `1862_usa_canada_pB_sr_mechanics` | GHU discount, NYH par lock, close triggers | None |
-| #12698 | `1862_usa_canada_pC_revenue` | Bonus markers + SLC transcontinental + Golden Spike | None |
-| #12699 | `1862_usa_canada_pD_bond_state` | Bond state + cert transformation | None |
-| #12700 | `1862_usa_canada_pE_bonus_mechanics` | Connection bonus mechanics, map badges, bonus choice | None |
-| #12701 | `1862_usa_canada_pF_bond_buyback` | Stock buyback + bond repayment + monopoly fee + sell movement | None |
-| #12713 | `1862_usa_canada_pG_gs_branch_port` | TOR tile overrides + status_str | None |
+**Note**: `p_icons` (#12742) is a standalone SVG-only PR off master — it must merge before pE_v2 is submitted, as pE introduces code that references those icon paths.
 
-**pF also covers:** monopoly fee (>60% threshold restored) and sell movement (skip <10% sales, down_per_10 once). Sprint 15 and Sprint 17 are implemented here.
+| PR | Branch | Files | Content | Status |
+|----|--------|-------|---------|--------|
+| #12622 | `p01_data` | — | Data skeleton | ✅ merged |
+| #12643 | `p02_group_unlock` | — | Corp group unlock | ✅ merged |
+| #12696 | `pA_game_fixes` | — | Game fixes + phase-gated tile-lay budget | ✅ merged |
+| #12736 | `pB_sr_mechanics_v2` | 2 code | GHU discount, NYH par lock, close triggers | 🔵 open — awaiting review |
+| #12742 | `p_icons` | 42 SVG | All bonus marker + SLC SVG icons (standalone) | 🔵 open — must merge before pE_v2 |
+| — | `pC_v2` | 4 code | Bonus markers, SLC bonus, Golden Spike, tile-lay budget | branch ready (stacked on pB) |
+| — | `pD_v2` | 4 code | Bond state + impassable borders | branch ready (stacked on pC_v2) |
+| — | `pE_v2` | 6 code | Connection bonus choice (ChooseBonus) + icon display | branch ready (needs p_icons merged first) |
+| — | `pF_v2` | 5 code | Bond buyback, sell movement, monopoly fee | branch ready (stacked on pE_v2) |
+| — | `pG_v2` | 1 code | VPSL icon placement, TP bonuses, operating rounds | branch ready (stacked on pF_v2) |
+| — | `pH_v2` | 7 code | SLC/Golden Spike overhaul, BUG-016/017/018, share_flags | branch ready (stacked on pG_v2) |
 
 ---
 
@@ -46,19 +49,45 @@ PRs are stacked; each is based on the previous. Do not create new PRs until the 
 - [x] `operating_rounds: 2` for all phases ✓
 - [x] `rusts_on: '6'` for 3/3E correct; 6/6E never rust ✓
 
-### SLC mechanics + SOC revenue `[t]`
+### SLC mechanics + SOC revenue `[~]`
 
-Five rule fixes implemented 2026-05-31 on branch `1862_usa_canada_pH_slc_mechanics`:
+Implemented and extended 2026-05-31 on branch `1862_usa_canada_pH_slc_mechanics`:
 - Asymmetric SLC route bonus (+50 layer / +30 other) via new Step::Track hook
 - SOC revenue $35 → $15 on first SLC connection; closes on Golden Spike
 - Golden Spike moves BOTH CPR and UP stocks right simultaneously
 - Every permanent train purchase moves stock (not just first)
 - SOC close trigger moved from float to Golden Spike
+- First connection payout ($20/10%) now fires on tile lay, not train run
+- Golden Spike fires on tile lay completing F14↔G9↔G3, not on train run
+- Route log messages show bonus breakdown (+$60 Bonus), (+$30 SLC)
+- Fixed process_run_routes (was process_run) in custom Route step
+- Moved slc_route_bonus above private so Route step can call it
+- Corp bonus display working in log for permanent bonuses
+- Revenue breakdown shown for both corp bonuses and SLC bonuses
 
-All 6 IRB scenarios passed. Browser test pending:
-- [ ] Lay yellow tile at G9 as UP → log shows bonus split; UP earns +50, CPR earns +30
+Browser verified 2026-05-31:
+- [x] CP Thunder Bay bonus (+$60) shows in route log ✓
+- [x] SLC bonus (+$30) shows in route log for CPR ✓
+- [x] Golden Spike fires on tile lay, both stocks move right ✓
+- [x] First connection payout fires on yellow SLC tile lay ✓
 
-`1862_usa_canada_pH_slc_mechanics`
+Still needs PR (stacked on pG_v2).
+
+`1862_usa_canada_pH_v2`
+
+---
+
+### Bonus token back-side display `[~]`
+
+User-logged 2026-05-31. When a corp bonus is activated:
+- **Permanent choice**: flip front-side bonus icon to back-side showing the route bonus amount (e.g. "+60")
+- **Cash choice**: remove bonus icon from map entirely
+
+`update_bonus_icon!` already handles this in game.rb but the back-side icon image may not be showing the correct amount. Needs browser verification that:
+1. The back-side icon displays the correct bonus value
+2. Cash choice removes the icon cleanly
+
+`1862_usa_canada_pH_v2`
 
 ---
 
