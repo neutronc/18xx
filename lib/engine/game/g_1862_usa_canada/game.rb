@@ -125,7 +125,7 @@ module Engine
             name: '2',
             train_limit: 4,
             tiles: [:yellow],
-            operating_rounds: 1,
+            operating_rounds: 2,
           },
           {
             name: '3',
@@ -148,7 +148,7 @@ module Engine
             on: '5',
             train_limit: 2,
             tiles: %i[yellow green brown],
-            operating_rounds: 3,
+            operating_rounds: 2,
             status: ['two_tile_lays'],
           },
           {
@@ -156,7 +156,7 @@ module Engine
             on: '6',
             train_limit: 2,
             tiles: %i[yellow green brown],
-            operating_rounds: 3,
+            operating_rounds: 2,
             status: ['two_tile_lays'],
           },
           {
@@ -164,7 +164,7 @@ module Engine
             on: '7',
             train_limit: 2,
             tiles: %i[yellow green brown gray],
-            operating_rounds: 3,
+            operating_rounds: 2,
             status: ['two_tile_lays'],
           },
           {
@@ -172,7 +172,7 @@ module Engine
             on: '8',
             train_limit: 2,
             tiles: %i[yellow green brown gray],
-            operating_rounds: 3,
+            operating_rounds: 2,
             status: ['two_tile_lays'],
           },
         ].freeze
@@ -372,6 +372,8 @@ module Engine
 
         def status_array(corporation)
           status = []
+          group = corp_group(corporation)
+          status << ["Group #{group}", 'bold'] if group
           if buyback_done?(corporation)
             status << ['5% shares', 'bold']
             status << ['Treasury: one 50% certificate (Aktienrückkauf)', 'bold']
@@ -534,6 +536,30 @@ module Engine
 
           company.close!
           @log << "#{company.name} closes (#{reason})"
+        end
+
+        VSPL_GREEN_TILES = %w[V_G P_G L_G S_G].freeze
+
+        def upgrades_to?(from, to, special = false, selected_company: nil)
+          return true if VSPL_GREEN_TILES.include?(from.name) && to.name == 'VSPL_B'
+
+          super
+        end
+
+        def upgrades_to_correct_color?(from, to, selected_company: nil)
+          return true if to.name == 'TOR'
+
+          super
+        end
+
+        def tile_valid_for_phase?(tile, hex: nil, phase_color_cache: nil)
+          return true if tile.name == 'TOR'
+
+          super
+        end
+
+        def status_str(corporation)
+          "#{corporation.presidents_percent}% President's Share"
         end
 
         def tile_lays(_entity)
