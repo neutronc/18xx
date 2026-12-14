@@ -25,11 +25,12 @@ One PR open at a time (maintainer rule) — wait for merge before opening the ne
 | #12789 / #13227 | `pD_v2` | Bond state + impassable borders | ❌ closed — bond content superseded by #13249 |
 | #13230 | `layer0_fixes` | Map data corrections + game metadata | ✅ merged 2026-11-27 |
 | #13249 | `p1_bond_buyback` | Bond (Schuldschein) + stock buyback (incl. `a2bd5689e`) | ✅ merged 2026-12-08 |
-| — | `p2_vpsl_tor` | VSPL green→brown merge, TOR special tile, status_str + group label, 2 ORs every phase | 🟢 rebased on master 2026-12-14 (`bcced4301`), 118 specs green, rubocop clean — **next PR** |
+| — | `p3_bonus_fix` | CORP_BONUSES per rules §13 (+NYC/SP/TP, −CPR/UP), Golden Spike: move right, no $50 payout — BUG-019/020/026 | `[>]` local `7d7426bdd` (+88/−25), 118 specs green, rubocop clean — **next PR** (not pushed) |
+| — | `p2_vpsl_tor` | VSPL green→brown merge, TOR special tile, status_str + group label, 2 ORs every phase | 🟢 local `35ef7aad2` (fork still has `bcced4301`) — PR after p3; rebase on p3 first |
 | — | `pE_v2` | Connection bonus choice (ChooseBonus) + icon display | ⚠️ stale: 657 behind upstream — rebase, check overlap |
 | — | `pF_v2` | Bond buyback, sell movement, monopoly fee | ⚠️ stale; likely partly/wholly redundant after #13249 — audit |
 | — | `pG_v2` | VPSL icon placement, TP bonuses, operating rounds | ⚠️ stale (stacked on pF_v2) |
-| — | `pH_v2` | SLC/Golden Spike overhaul, BUG-016/017/018, share_flags | ⚠️ stale (stacked on pG_v2) |
+| — | `pH_v2` | SLC/Golden Spike overhaul, BUG-016/017/018, share_flags | ⚠️ stale (stacked on pG_v2); **SOC changes contradict rules §4** — see BUG-027..030 before porting |
 
 ---
 
@@ -74,6 +75,8 @@ Browser verified 2026-05-31:
 - [x] First connection payout fires on yellow SLC tile lay ✓
 
 Still needs PR (stacked on pG_v2).
+
+⚠️ 2026-12-14 rules check (Golden Spike rules §4 P7, §5): SOC revenue drops to $15 when CPR **or UP floats** and SOC closes when **both have floated** — not on SLC connection / Golden Spike. The two SOC bullets above are wrong; master's `CLOSE_ON_FLOATED` is right. The +50/+30 SLC bonus, per-corp $20/10% payout and tile-lay trigger bullets match the rules. See BUG-027..030.
 
 `1862_usa_canada_pH_v2`
 

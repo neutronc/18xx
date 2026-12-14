@@ -106,9 +106,10 @@ L4 — Structural engine divergence (avoid)
 - **Monopoly fee**: owning >60% costs 20% of face value per share above threshold
 - **E-trains**: express variant of each base type; pay N stops, visit unlimited
 - **Salt Lake City bonus**: +50 per visit for the corp that lays the first yellow tile at G9; +30 for the other SLC corp (CPR/UP); no bonus until yellow is placed
-- **SOC (P7) revenue**: $35 while neither CPR nor UP has connected to SLC; drops to $15 when the first connects; closes when both connect (Golden Spike)
-- **Golden Spike event**: triggered when both CPR and UP have connected to SLC — both stocks move right one step simultaneously; SOC closes
-- **Private close triggers**: SOC closes on Golden Spike; NHSC closes when NYH floats; PSC closes when WP pays first dividend; FNY closes when NYC pays first dividend
+- **SOC (P7) revenue**: $35 until CPR or UP floats; $15 once one has floated; closes when both have floated (§4 P7 — not tied to SLC)
+- **SLC connection payout**: when UP connects Omaha–SLC, and separately when CPR connects Sacramento–SLC, every shareholder gets $20 per 10% (§5)
+- **Golden Spike event**: Omaha–SLC–Sacramento complete (second corp reaches SLC) — both stocks move right one step; no cash payout (§5)
+- **Private close triggers**: SOC closes when both CPR and UP have floated; NHSC closes when NYH floats; PSC closes when WP pays first dividend; FNY closes when NYC pays first dividend
 - **Stock boosts (CPR/UP)**: every permanent train purchased from bank moves that corp's stock right one step
 
 ---

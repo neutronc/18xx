@@ -14,17 +14,47 @@ Do not delete entries — the history is the value.
 ## Summary
 
 ```
-Open: 5   Fixed: 21   Won't fix: 0   Total: 26
+Open: 9   Fixed: 21   Won't fix: 0   Total: 30
 ```
 
 ---
 
 ## Open
 
+### BUG-027 — SLC route bonus amounts wrong on master
+
+- **Date:** 2026-12-14
+- **Status:** OPEN — pH_v2 has the +50/+30 logic (port it)
+- **Severity:** HIGH — wrong revenue for CPR/UP
+- Rule (§5, photo `20251229_084554.jpg`): once the yellow SLC tile is laid, the laying corp gets +50 and the other SLC corp +30 whenever a train visits SLC.
+- Master: `slc_route_bonus` pays 30 to both, or 15 while SOC is open (`SLC_ROUTE_BONUS_SOC`) — SOC has nothing to do with the SLC bonus.
+
+### BUG-028 — $20 per 10% SLC connection payout missing on master
+
+- **Date:** 2026-12-14
+- **Status:** OPEN — pH_v2 has it (`SLC_FIRST_CONNECTION_BONUS = 20`)
+- **Severity:** MEDIUM — missing cash
+- Rule (§5): when UP has track Omaha–SLC, every shareholder gets $20 per 10%; separately the same when CPR has track Sacramento–SLC. Use `.to_f` / per-cert rounding for 5% shares (cf. BUG-023).
+
+### BUG-029 — Golden Spike trigger timing
+
+- **Date:** 2026-12-14
+- **Status:** OPEN — pH_v2 moves it to tile lay
+- **Severity:** MEDIUM — event fires late
+- Rule (§5): "Sobald die Strecke von Omaha über SLC nach Sacramento fertiggestellt ist" — track completion. Master fires in `check_golden_spike!` from the Dividend step when a *train route* visits SLC.
+
+### BUG-030 — pH_v2 SOC changes contradict the rules
+
+- **Date:** 2026-12-14
+- **Status:** OPEN — do not port these parts of pH_v2
+- **Severity:** HIGH (if ported)
+- Rule (§4 P7, photo `20251229_084523.jpg`): "Ist eine von beiden Gesellschaften eröffnet, reduziert sich die Ausschüttung auf 15$. Die P7 wird geschlossen sobald beide Gesellschaften eröffnet wurden."
+- pH_v2 drops SOC revenue on first SLC *connection* and closes SOC on Golden Spike. Master's `CLOSE_ON_FLOATED` (SOC closes when both float) is correct; check that the $35→$15 revenue drop on first float exists on master.
+
 ### BUG-026 — upstream `CORP_BONUSES` and Golden Spike event diverge from the rules
 
 - **Date:** 2026-12-14
-- **Status:** OPEN — fixed on `1862_usa_canada_pH_v2` (not yet upstream; branch is 657 behind master)
+- **Status:** OPEN — fixed on `1862_usa_canada_p3_bonus_fix` `7d7426bdd` (local, not yet PR'd); close when merged. SLC parts split out to BUG-027..029.
 - **Severity:** HIGH — wrong revenue/cash for most corporations
 - Rule: Golden Spike rules §13 *Gesellschaftsübersicht* (p.12, photo `20251229_084839.jpg`) and §5 *Bonusrouten* (p.4, photo `20251229_084554.jpg`). The TP charter (`1862-Rest-2025.pdf` p.13) and the other charters agree.
 - Upstream master (after #12788/#13249) has the old pC table:
@@ -40,7 +70,7 @@ Open: 5   Fixed: 21   Won't fix: 0   Total: 26
 ### BUG-019 — TP El Paso bonus amount unconfirmed
 
 - **Date:** 2026-12-06
-- **Status:** OPEN — amount confirmed 2026-12-14, code not yet changed
+- **Status:** OPEN — fixed on `1862_usa_canada_p3_bonus_fix` `7d7426bdd` (local); close when merged
 - **Severity:** MEDIUM — rule verification
 - Was a `FIXME` in `game.rb` `CORP_BONUSES` (removed in PR #13249 comment cleanup). TP El Paso entry is omitted until the amount is confirmed from the rulebook.
 - **Confirmed:** TP = El Paso 100/+30, V/P/S/L 200/+60 (rules §13 table; TP charter `1862-Rest-2025.pdf` p.13). Add to `CORP_BONUSES` with the BUG-026 fix.
@@ -48,7 +78,7 @@ Open: 5   Fixed: 21   Won't fix: 0   Total: 26
 ### BUG-020 — GOLDEN_SPIKE_SHAREHOLDER_BONUS (50) unconfirmed
 
 - **Date:** 2026-12-06
-- **Status:** OPEN — confirmed wrong 2026-12-14; tracked in BUG-026
+- **Status:** OPEN — fixed on `1862_usa_canada_p3_bonus_fix` `7d7426bdd` (local); close when merged
 - **Severity:** MEDIUM — rule verification
 - Was a `FIXME` in `game.rb` (removed in PR #13249 comment cleanup). Verify the amount against the rulebook.
 - **Rule (§5, photo `20251229_084554.jpg`):** no Golden Spike cash payout exists. Shareholders get $20 per 10% when *each* corp connects its own home to SLC (UP: Omaha–SLC, CPR: Sacramento–SLC). Completing Omaha–SLC–Sacramento only moves both share prices 1 step right. `GOLDEN_SPIKE_SHAREHOLDER_BONUS` must be removed (already gone on pH_v2).
