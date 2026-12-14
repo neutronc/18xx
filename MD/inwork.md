@@ -9,25 +9,26 @@ Branch tag: backtick-wrapped branch name at end of each item line; `?` = branch 
 
 ---
 
-## PR Chain — Current State (2026-06-06)
+## PR Chain — Current State (2026-12-14)
 
-PRs are stacked; each is based on the previous. Do not create new PRs until the chain is clear of review blockers.
+One PR open at a time (maintainer rule) — wait for merge before opening the next.
+`origin` = fork (neutronc), `upstream` = tobymao. Branch new work from `upstream/master`.
 
-**Note**: `p_icons` (#12742) is a standalone SVG-only PR off master — it must merge before pE_v2 is submitted, as pE introduces code that references those icon paths.
-
-| PR | Branch | Files | Content | Status |
-|----|--------|-------|---------|--------|
-| #12622 | `p01_data` | — | Data skeleton | ✅ merged |
-| #12643 | `p02_group_unlock` | — | Corp group unlock | ✅ merged |
-| #12696 | `pA_game_fixes` | — | Game fixes + phase-gated tile-lay budget | ✅ merged |
-| #12736 | `pB_sr_mechanics_v2` | 2 code | GHU discount, NYH par lock, close triggers | 🔵 open — awaiting review |
-| #12742 | `p_icons` | 42 SVG | All bonus marker + SLC SVG icons (standalone) | 🔵 open — must merge before pE_v2 |
-| — | `pC_v2` | 4 code | Bonus markers, SLC bonus, Golden Spike, tile-lay budget | branch ready (stacked on pB) |
-| — | `pD_v2` | 4 code | Bond state + impassable borders | branch ready (stacked on pC_v2) |
-| — | `pE_v2` | 6 code | Connection bonus choice (ChooseBonus) + icon display | branch ready (needs p_icons merged first) |
-| — | `pF_v2` | 5 code | Bond buyback, sell movement, monopoly fee | branch ready (stacked on pE_v2) |
-| — | `pG_v2` | 1 code | VPSL icon placement, TP bonuses, operating rounds | branch ready (stacked on pF_v2) |
-| — | `pH_v2` | 7 code | SLC/Golden Spike overhaul, BUG-016/017/018, share_flags | branch ready (stacked on pG_v2) |
+| PR | Branch | Content | Status |
+|----|--------|---------|--------|
+| #12622 | `p01_data` | Data skeleton | ✅ merged |
+| #12643 | `p02_group_unlock` | Corp group unlock | ✅ merged |
+| #12696 | `pA_game_fixes` | Game fixes + phase-gated tile-lay budget | ✅ merged |
+| #12736 | `pB_sr_mechanics_v2` | GHU discount, NYH par lock, close triggers | ✅ merged 2026-06-28 |
+| #12742 | `p_icons` | Bonus marker + SLC SVG icons | ✅ merged 2026-06-06 |
+| #12788 | `pC_v2` | Bonus markers, SLC bonus, Golden Spike, tile-lay budget | ✅ merged 2026-11-24 |
+| #12789 / #13227 | `pD_v2` | Bond state + impassable borders | ❌ closed — bond content superseded by #13249 |
+| #13230 | `layer0_fixes` | Map data corrections + game metadata | ✅ merged 2026-11-27 |
+| #13249 | `p1_bond_buyback` | Bond (Schuldschein) + stock buyback (incl. `a2bd5689e`) | ✅ merged 2026-12-08 — branch can be deleted |
+| — | `pE_v2` | Connection bonus choice (ChooseBonus) + icon display | ⚠️ stale: 657 behind upstream — rebase, check overlap; **next PR** |
+| — | `pF_v2` | Bond buyback, sell movement, monopoly fee | ⚠️ stale; likely partly/wholly redundant after #13249 — audit |
+| — | `pG_v2` | VPSL icon placement, TP bonuses, operating rounds | ⚠️ stale (stacked on pF_v2) |
+| — | `pH_v2` | SLC/Golden Spike overhaul, BUG-016/017/018, share_flags | ⚠️ stale (stacked on pG_v2) |
 
 ---
 
