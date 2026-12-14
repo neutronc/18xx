@@ -76,7 +76,7 @@ Browser verified 2026-05-31:
 
 Still needs PR (stacked on pG_v2).
 
-⚠️ 2026-12-14 rules check (Golden Spike rules §4 P7, §5): SOC revenue drops to $15 when CPR **or UP floats** and SOC closes when **both have floated** — not on SLC connection / Golden Spike. The two SOC bullets above are wrong; master's `CLOSE_ON_FLOATED` is right. The +50/+30 SLC bonus, per-corp $20/10% payout and tile-lay trigger bullets match the rules. See BUG-027..030.
+⚠️ 2026-12-14 rules check (Golden Spike rules §4 P7, §5): SOC revenue drops to $15 when CPR **or UP floats** and SOC closes when **both have floated** — not on SLC connection / Golden Spike. The two SOC bullets above are wrong — and master is wrong too (closes SOC on the *first* float, no $15 drop). The +50/+30 SLC bonus, per-corp $20/10% payout and tile-lay trigger bullets match the rules. See BUG-027..030.
 
 `1862_usa_canada_pH_v2`
 

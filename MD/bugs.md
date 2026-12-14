@@ -49,7 +49,8 @@ Open: 9   Fixed: 21   Won't fix: 0   Total: 30
 - **Status:** OPEN — do not port these parts of pH_v2
 - **Severity:** HIGH (if ported)
 - Rule (§4 P7, photo `20251229_084523.jpg`): "Ist eine von beiden Gesellschaften eröffnet, reduziert sich die Ausschüttung auf 15$. Die P7 wird geschlossen sobald beide Gesellschaften eröffnet wurden."
-- pH_v2 drops SOC revenue on first SLC *connection* and closes SOC on Golden Spike. Master's `CLOSE_ON_FLOATED` (SOC closes when both float) is correct; check that the $35→$15 revenue drop on first float exists on master.
+- pH_v2 drops SOC revenue on first SLC *connection* and closes SOC on Golden Spike — both wrong.
+- Master is wrong too: `CLOSE_ON_FLOATED` maps CPR→SOC and UP→SOC, so SOC closes when the **first** of them floats; there is no $35→$15 revenue drop. Correct: first float → revenue $15; second float → close.
 
 ### BUG-026 — upstream `CORP_BONUSES` and Golden Spike event diverge from the rules
 
