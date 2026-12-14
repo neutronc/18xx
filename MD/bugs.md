@@ -14,12 +14,40 @@ Do not delete entries — the history is the value.
 ## Summary
 
 ```
-Open: 0   Fixed: 18   Won't fix: 0   Total: 18
+Open: 4   Fixed: 21   Won't fix: 0   Total: 25
 ```
 
 ---
 
 ## Open
+
+### BUG-019 — TP El Paso bonus amount unconfirmed
+
+- **Date:** 2026-12-06
+- **Status:** OPEN
+- **Severity:** MEDIUM — rule verification
+- Was a `FIXME` in `game.rb` `CORP_BONUSES` (removed in PR #13249 comment cleanup). TP El Paso entry is omitted until the amount is confirmed from the rulebook.
+
+### BUG-020 — GOLDEN_SPIKE_SHAREHOLDER_BONUS (50) unconfirmed
+
+- **Date:** 2026-12-06
+- **Status:** OPEN
+- **Severity:** MEDIUM — rule verification
+- Was a `FIXME` in `game.rb` (removed in PR #13249 comment cleanup). Verify the amount against the rulebook.
+
+### BUG-021 — operating_rounds per phase unverified
+
+- **Date:** 2026-12-06
+- **Status:** OPEN
+- **Severity:** LOW — rule verification
+- Was a `FIXME` above `PHASES` in `game.rb` (removed in PR #13249 comment cleanup). Sprint 16 notes say `operating_rounds: 2` was confirmed; close this once re-checked.
+
+### BUG-022 — Bonus marker cash-vs-permanent choice auto-selects :permanent
+
+- **Date:** 2026-12-06
+- **Status:** OPEN
+- **Severity:** MEDIUM — rule violation
+- Was a `FIXME` in `game.rb` (`activate_new_bonuses!`, removed in PR #13249 comment cleanup). On this branch, the director is never offered the cash option. Addressed by the ChooseBonus step on `pE_v2`.
 
 ### BUG-018 — No SLC bonus marker visible on G9 for CPR/UP
 
@@ -80,6 +108,31 @@ Open: 0   Fixed: 18   Won't fix: 0   Total: 18
 ---
 
 ## Resolved
+
+### BUG-023 — Post-buyback dividend not rounded per 5% cert
+
+- **Date:** 2026-12-06
+- **Status:** FIXED 2026-12-08 `a2bd5689e` (merged upstream in #13249, `6958f64ff`)
+- **Severity:** MEDIUM — rule violation
+- Rule (Einfahrergebnis): "Bei 5% Stückelungen wird die Ausschüttung je Anteil zu Gunsten des Spielers aufgerundet. Bei einer Ausschüttung von 150$ erhält jeder 5% Anteil 8$ …, die Gesellschaft erhält für ihren 50% Anteil 70$."
+- Code rounds once per holder (2×5% at $150 → $15, rule says $16) and pays the corp `ceil(10 × 7.5) = 75` instead of the remainder (70).
+- **Fix.** `Step::Dividend#dividends_for_entity` ceils per certificate; `corporation_dividends` pays the corp the remainder of the total.
+
+### BUG-024 — Buyback payout uses `price / 2` (Opal float division)
+
+- **Date:** 2026-12-06
+- **Status:** FIXED 2026-12-08 `a2bd5689e` (merged upstream in #13249, `6958f64ff`)
+- **Severity:** HIGH — server/browser divergence
+- `execute_buyback_payout!`: `corporation.share_price.price / 2` is integer division in MRI but float in Opal (odd prices, e.g. 85 → 42 vs 42.5). Rules give no rounding for odd prices — needs a rule decision, then `(x.to_f / 2).floor` or `.ceil`.
+- **Fix.** `buyback_half_price` uses `(price.to_f / 2).ceil` — rounds in the players' favour.
+
+### BUG-025 — Bond always taken at maximum
+
+- **Date:** 2026-12-06
+- **Status:** FIXED 2026-12-08 `a2bd5689e` (merged upstream in #13249, `6958f64ff`)
+- **Severity:** LOW — missing option
+- Rule (§10 Aktienrückkauf): "Der maximal mögliche Schuldschein ist die … benötigte Summe, aufgerundet auf volle 100$. Bereits vorhandenes Betriebskapital kann, muss aber nicht verwendet werden." The director may take a smaller bond and use treasury cash; `record_bond!` always takes the maximum.
+- **Fix.** `buyback_bond_options` offers every $100 step from the minimum needed (after treasury cash) up to the maximum; `record_bond!` validates the chosen amount.
 
 ### BUG-013 — CORP_BONUSES V/P/S/L uses C1 (Victoria) instead of D2 (Portland)
 
