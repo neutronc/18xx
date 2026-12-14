@@ -24,8 +24,9 @@ One PR open at a time (maintainer rule) — wait for merge before opening the ne
 | #12788 | `pC_v2` | Bonus markers, SLC bonus, Golden Spike, tile-lay budget | ✅ merged 2026-11-24 |
 | #12789 / #13227 | `pD_v2` | Bond state + impassable borders | ❌ closed — bond content superseded by #13249 |
 | #13230 | `layer0_fixes` | Map data corrections + game metadata | ✅ merged 2026-11-27 |
-| #13249 | `p1_bond_buyback` | Bond (Schuldschein) + stock buyback (incl. `a2bd5689e`) | ✅ merged 2026-12-08 — branch can be deleted |
-| — | `pE_v2` | Connection bonus choice (ChooseBonus) + icon display | ⚠️ stale: 657 behind upstream — rebase, check overlap; **next PR** |
+| #13249 | `p1_bond_buyback` | Bond (Schuldschein) + stock buyback (incl. `a2bd5689e`) | ✅ merged 2026-12-08 |
+| — | `p2_vpsl_tor` | VSPL green→brown merge, TOR special tile, status_str + group label, 2 ORs every phase | 🟢 rebased on master 2026-12-14 (`bcced4301`), 118 specs green, rubocop clean — **next PR** |
+| — | `pE_v2` | Connection bonus choice (ChooseBonus) + icon display | ⚠️ stale: 657 behind upstream — rebase, check overlap |
 | — | `pF_v2` | Bond buyback, sell movement, monopoly fee | ⚠️ stale; likely partly/wholly redundant after #13249 — audit |
 | — | `pG_v2` | VPSL icon placement, TP bonuses, operating rounds | ⚠️ stale (stacked on pF_v2) |
 | — | `pH_v2` | SLC/Golden Spike overhaul, BUG-016/017/018, share_flags | ⚠️ stale (stacked on pG_v2) |
