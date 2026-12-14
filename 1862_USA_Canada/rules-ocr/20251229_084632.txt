@@ -1,0 +1,88 @@
+. Eger Gleisverläufe dürfen bei einem Austausch nicht unterbrochen werden oder verloren ge-
+
+en.
+
+e _ Plättchen ohne Städte dürfen nach dem Austausch keine Städte enthalten. Plättchen mit Städten müs-
+sen nach dem Austausch wieder entsprechende Städte enthalten. Kleinstädte, normale Städte, Son-
+derstädte und normale Gleisteile dürfen untereinander nie vertauscht werden.
+
+e Durch den Austausch von Städten kann zusätzlicher Platz für einen Bahnhofsmarker entstehen. So-
+fern auf einem Plättchen mindestens ein freier Platz für einen Bahnhof ist, können beliebige Gesell-
+schaften Strecken durch diesen Bahnhof führen und jenseits regelgemäß weiterbauen.
+
+e _ Ausgetauschte Plättchen stehen wieder zur Verfügung.
+
+e _ Auf vorgedruckte gelbe Teile können grüne Plättchen gelegt werden. Dies gilt als Austausch.
+
+e _Auf.das vorgedruckte Teil in Omaha muss zuerst eine große gelbe Stadt gebaut werden bevor es wei-
+ter aufgerüstet werden kann.
+
+8. Bahnhöfe errichten
+
+oe _ Jede Gesellschaft startet auf ihrem Heimatbahnhof. Dort wird, sobald die Gesellschaft das erste mal agiert,
+der erste (kostenlose) Bahnhofsmarker platziert. Die Aktiengesellschaft darf in dieser und jeder weiteren
+keit 4 weiteren Bahnhof errichten (solange vorhanden und die Gesellschaft über genügend Geld ver-
+ügt).
+
+e _ Auf einem Hexfeld darf von einer Gesellschaft nur ein Bahnhofsmarker gelegt werden.
+
+e Bahnhöfe dienen folgenden Zwecken:
+
+- An jeder von einer Gesellschaft befahrenen Strecke muss sich irgendwo einer ihrer Bahnhofsmarker
+befinden. Eine E-Lok muss an mindestens 1 eigenen Bahnhof anhalten.
+
+- Sollte eine Stadt vollkommen von fremden Bahnhofsmarkern besetzt sein, so kann keine außer diesen
+Gesellschaften hindurch fahren.
+
+-  Anjeder Strecke die eine Gesellschaft bauen will muss sich irgendwo einer ihrer Bahnhofsmarker be-
+finden.
+
+Heimatbahnhöfe können/müssen umsonst errichtet werden.
+
+Der erste weitere Bahnhof kostet 40$, die weiteren dann 80$ bzw. 120$.
+
+In jeder Runde kann nur ein Bahnhofsmarker (zusätzlich zum Heimatbahnhof) gelegt werden.
+
+Ein Bahnhof darf nur errichtet werden, wenn eine Verbindung beliebiger Länge zu einem Bahnhof dersel-
+
+ben Gesellschaft besteht. Ein Fahrtrichtungswechsel ist hierbei nicht erlaubt.
+
+« _Ineiner Stadt, in der eine noch nicht in Betrieb befindliche Gesellschaft ihren Heimatbahnhof hat, darf ein
+fremder Bahnhof nur errichtet werden, wenn noch mindestens ein freier Platz für den Bahnhofsmarker der
+noch nicht in Betrieb befindlichen Gesellschaft frei bleibt.
+
+9. Lokomotiven
+
+« Allgemeines
+e Gesellschaften können im Spiel 2 Arten von Loks kaufen und besitzen.'Beim Kauf entscheidet der
+Direktor welcher Art die Lok für die gesamte Partie angehören soll. Die Lokkärtchen sind doppel-
+seitig bedruckt und je nachdem wie es auf dem Gesellschaftstableau abgelegt wird bestimmt dies
+den Kaufpreis und die spätere Funktion der Lok.
+Lokomotiven können maximal soviele Bahnhöfe anfahren wie es die aufgedruckte Zahl vorgibt.
+
+e „normale“ Loks
+halten zwingend an jedem Bahnhof, egal ob groß oder klein.
+e E-Loks
+
+dürfen beliebige Bahnhöfe auf der Strecke durchfahren, diese bringen dann kein Einkommen, zäh-
+len aber auch nicht gegen die Reichweite der Lok (aufgedruckte Zahl).
+
+e Betrieb der Loks
+e Allgemeines
+e _ Eine Gesellschaft kann jede ihrer Loks einmal je Runde (OR) eine Strecke befahren lassen. Da
+der Kauf von Loks nach dem Betrieb der Loks stattfindet, kann eine Lok nie bereits in dem Spiel-
+zug benutzt werden in dem sie gekauft wird.
+e Eine Strecke besteht aus mindestens zwei verschiedenen Bahnhöfen, die durch Gleise miteinan-
+der verbunden sind.
+e _ Jede befahrene Strecke muss irgendwo einen Bahnhofsmarker der gerade agierenden Gesell-
+schaft aufweisen.
+e _Aufder Fahrt kann man kleine und große Bahnhöfe anschließen, die Anzahl der Bahnhöfe darf al-
+lerdings die Reichweite der Loks (aufgedruckte Zahl) nicht überschreiten.
+e _ Mit Ausnahme der E-Loks, die beliebige Bahnhöfe auslassen können, dürfen keine auf der Stre-
+cke liegenden Bahnhöfe/Städte ausgelassen werden.
+* _ Eine Strecke darf die gleiche Stadt nicht mehrfach beinhalten, außer sie besitzt ein getrenntes
+Streckennetz (wie z.B. NY in gelb und grün).
+° _ Eine Strecke kann ihren Anfangs- oder Endpunkt in einem Bahnhof haben, der komplett mit Bahn-
+hofsmarkern andere Gesellschaften belegt ist. Sie kann aber nicht über diesen blockierten Bahn-
+hof hinaus geführt werden.
+

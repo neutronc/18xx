@@ -1,0 +1,59 @@
+Auswirkungen durch den Kauf neuer Loks
+
+Loks können nie freiwillig abgegeben bzw. verschrottet werden.
+Die Gesellschaft zahlt den vollen Preis aus dem Betriebskapital.
+
+Sollte eine Gesellschaft nicht genügend Betriebskapital besitzen und eine Lok kaufen müssen
+(= Notfinanzierung):
+
+So muss der Direktor den Fehlbetrag aus seinem Privatvermögen ausgleichen.
+
+Bei einer Notfinanzierung muss eine aktuell verfügbare „normale“ Lok aus der Bank gekauft wer-
+den. Es darf auf diesem Weg keine E-Lok gekauft werden!
+
+Der Direktor darf mit seinem privaten Geld keine weitere Lok für die Gesellschaft kaufen oder sie
+sonst in irgendeiner Art unterstützen. Das heißt, dass die Gesellschaft beim Kauf einer vom Direk-
+tor mitfinanzierten Lok keinen einzigen Dollar übrigbehalten darf.
+
+Reicht das Privatgeld des Direktors nicht aus, um den Fehlbetrag zu finanzieren, so geht der Kurs
+der Gesellschaft je angefangener fehlender 1008 in der Aktienkurstabelle um 1 Feld nach links.
+Beispiel: Lok kostet 650$, Spieler besitzt 400$, Kurs geht um 3 Felder nach links.
+
+Die fehlenden 250$ müssen nicht bezahlt werden (auch später nicht)!
+
+Der Direktor darf und muss keine Aktien verkaufen.
+
+Zu Beginn der ersten Betriebsrunde (gelbe Phase)
+- 1 gelbes Teil bauen
+
+-  Loklimit 4
+
+-  Niedriger Wert der (roten) Fernverbindungen
+
+Mit dem Kauf der ersten 3/3E Lok (grüne Phase)
+- Grüne Teile verfügbar
+
+- 2 Gelbe Teile bauen oder 1 Teil aufrüsten
+
+-  Aktienrückkauf möglich
+
+Mit dem Kauf der ersten 4/4E Lok
+-  2/2E Loks werden verschrottet
+-  Loklimit je Gesellschaft 3
+
+Mit dem Kauf der ersten 5/5E Lok (braune Phase)
+- Braune Teile verfügbar
+
+-  Loklimit je Gesellschaft 2
+
+_ Hoher Wert der (roten) Fernverbindungen
+
+Mit dem Kauf der ersten 6/6E Lok
+-  3/3E Loks werden verschrottet
+
+Mit dem Kauf der ersten 7/7E Lok (graue Phase)
+- Graue Teile verfügbar
+
+Mit dem Kauf der ersten 8er Lok
+_ AJ/4E Loks werden verschrottet
+

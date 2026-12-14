@@ -1,0 +1,100 @@
+Bei gleichen Kurswerten auf unterschiedlichen Feldern der Kurswerttabelle, kommt die Gesellschaft
+zuerst an die Reihe, deren Marker weiter rechts liegt.
+
+© Ablauf des Spielzugs einer Gesellschaft (Betriebsrunde)
+
+- Der Spielzug einer Gesellschaft besteht aus folgenden Aktivitäten, die in genau dieser Reihenfolge
+durchgeführt werden:
+1. Gleisteile bauen
+
+- legen eines oder zwei gelber Gleisplättchen oder
+
+- austauschen eines bereits liegenden Gleisplättchen oder
+
+- aufrüsten eines vorgedruckten Hexfelds
+
+Kauf (legen) eines Bahnhofmarkers
+
+Betrieb der in Besitz befindlichen Loks
+
+-  _Bonusmarker aktivieren (siehe auch V. Bonusrouten)
+
+-  Einfahrergebnis berechnen
+
+- auszahlen oder einsparen
+
+Aktienkursveränderung
+
+Loks kaufen
+
+Aktienrückkauf (ab dem Kauf der ersten 3/3E Lok)
+
+. Schuldschein zurückzahlen (freiwillig)
+
+Die Betriebsrunde ist beendet, wenn alle Gesellschaften, die in Betrieb sind, einmal an der Reihe wa-
+
+ren. Es folgt eine weitere Betriebsrunde oder eine Aktienrunde.
+
+on
+
+non»
+
+7. Streckenbau
+® Legen von Gleisplättchen
+
+e Entsprechend dem über dem Spielplan liegenden Sechseckraster (Hexfelder) können gelbe sechse-
+ckige Plättchen gelegt werden, diese stellen Gleise dar. Graue und rote Felder gelten als bereits be-
+stehende Gleise und können nicht bebaut werden.
+
+® Jede Gesellschaft kann während ihrer Betriebsrunde zunächst nur ein gelbes Teil legen.
+
+° Mit dem Kauf der ersten 3/3E Lok dürfen auch zwei gelbe Teile gelegt werden.
+
+e Anfangs gibt es nur gelbe Gleisplättchen, die auf den Feldern des Spielplans platziert werden. Art und
+Lage des Plättchens müssen eine Verlängerung eines bereits existierenden und von der Gesellschaft
+befahrbaren Gleises darstellen. Das neue Gleis muss von einem Bahnhofsmarker dieser Gesellschaft
+ausgehen und darf nicht durch Marker anderer Gesellschaften blockiert sein.
+
+e _Inihrem ersten Spielzug legt eine Gesellschaft ein Plättchen auf ihren Heimatbahnhof, außer sie star-
+tet von einem der bereits vorgedruckten Felder oder das entsprechende Bahnhofsplättchen wurde be-
+reits anderweitig gelegt.
+
+e Im offenen Gelände dürfen nur Plättchen ohne Bahnhöfe gelegt werden.
+
+e _Aufeine Kleinstadt (kleiner schwarzer Punkt) wird ein Bahnhof mit einem großen schwarzen Querbal-
+ken gelegt.
+
+e _Aufeine Stadt (weißer Kreis) wird ein großer Bahnhof (Kreis) gelegt.
+
+e Auf .die speziell gekennzeichneten Städte ( V, P,L, M, NY, Mtl, NO, Chi, SLC ) wird ein Bahnhofsplätt-
+chen mit entsprechender Kennzeichnung gelegt.
+
+° Kein Plättchen darf so gelegt werden, dass ein oder mehrere Gleise am Spielfeldrand, in den grauen
+Bereich im Nordosten oder in den dicken schwarzen Balken, nördlich von Chicago, enden, außer in die
+Richtungspfeile für die roten Fernverbindungen oder in vorgedruckte (graue) Gleisteile.
+
+e Ein Gleisplättchen darf so weitergebaut werden, dass es nicht an Gleise auf einem benachbarten Plätt-
+chen anschließt.
+
+e Das erstmalige bauen auf Feldern mit Bergen, Flüssen und Küsten verursacht Kosten, die bei der aller
+ersten Bebauung des jeweiligen Feldes anfallen. Die Preise sind jeweils aufgedruckt (Küsten 40$,
+Flüsse 40$, Berge 80$). Die Zahlung an die Bank erfolgt aus dem Betriebskapital der bauenden Ge-
+sellschaft vor dem Legen des Plättchens.
+
+®e Sind auf dem Spielplan dünne Linien eingezeichnet (z.B. auf der Strecke von UP- CPR) so muss das
+zuerst dort gebaute Gleisteil zwingend exakt in dieser Ausrichtung gelegt werden. Diese dünnen Linien
+entsprechen einer vorgegeben Planung und können nicht befahren werden, jedoch können (z.B. bei
+Toronto) dort Gleise enden (es darf aber nicht jenseits der dünnen Linie weitergebaut werden).
+
+e Austausch von Gleisplättchen
+«e Statt ein oder, ab der grünen Phase, zwei gelbe Plättchen zu legen, kann eine Gesellschaft ein bereits
+liegendes oder vorgedrucktes Plättchen austauschen bzw. aufrüsten.
+- . Gelbe Plättchen werden durch grüne Plättchen ersetzt.
+- Grüne Plättchen werden durch braune Plättchen ersetzt.
+- Braune Plättchen werden durch graue Plättchen ersetzt.
+Grüne Plättchen stehen mit dem Kauf der ersten 3/3E Lok zur Verfügung.
+Braune Plättchen stehen mit dem Kauf der ersten 5/5E Lok zur Verfügung.
+Graue Plättchen stehen mit dem Kauf der ersten 7/7E Lok zur Verfügung.
+Eine Gesellschaft darf nur Gleisplättchen austauschen, die sie nach dem Austausch auch befahren
+kann (mit einer Lok mit unendlicher Reichweite).
+

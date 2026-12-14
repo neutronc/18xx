@@ -1,0 +1,94 @@
+Allgemeines
+
+Reihenfolge
+
+Aktienkursveränderungen am Ende einer Aktienrunde
+
+Allgemeines
+
+Kauf von Aktien
+
+11. Aktienrunden
+
+Während der Aktienrunde handeln die Spieler.
+
+Sie können Aktien verkaufen und/oder kaufen (nur in dieser Reihenfolge) oder passen.
+
+Jeder Aktienhandel findet grundsätzlich zwischen einem Spieler und der Bank statt.
+
+Neue Aktien sind von der Bank zum festgelegten Ausgabepreis erhältlich.
+
+Alte Aktien aus dem Bankpool sind zum aktuellen Kurs (Kursmarker auf der Aktienkurstabelle) erhält-
+lich.
+
+Der Kursmarker auf der Aktienkurstabelle zeigt immer den Wert eines 10% Anteils.
+
+Nach einer Aktienrunde folgen immer 2 Betriebsrunden.
+
+Der Direktor einer Gesellschaft mit einem Schuldschein darf keine Aktien dieser Gesellschaft
+verkaufen!
+
+Startspieler in der Aktienrunde ist derjenige, der gerade im Besitz des Startspieler-Kärtchens ist.
+Hat ein Spieler seinen Zug beendet, ist der links von ihm sitzende Spieler an der Reihe.
+
+Wenn alle Spieler reihum einmal in Folge nicht agiert haben, endet die Aktienrunde.
+
+Der Spieler links vom zuletzt agierenden Spieler bekommt das Startspieler-Kärtchen. Er darf in der
+nächsten Aktienrunde als Erster agieren.
+
+Passiert in einer Aktienrunde überhaupt nichts, bleibt das Startspieler-Kärtchen beim gegenwärtigen
+Besitzer.
+
+Befinden sich am Ende einer Aktienrunde alle Aktien einer Gesellschaft in Spieler- und/oder Gesell-
+schaftsbesitz (nur durch Aktienrückkauf möglich), dann erhöht sich der Kurs dieser Aktiengesellschaft.
+Dazu wird der Kursmarker auf der Aktienkurstabelle um eine Zeile nach oben gerückt. Ist das Feld
+schon von anderen Markern belegt, wird der neue Marker unter diese geschoben.
+
+Sollte der obere Rand, der Kurstabelle, bereits erreicht sein, bleibt der Kurs unverändert.
+
+12. Der Spielzug eines Spielers in der Aktienrunde
+
+Während seines Spielzugs kann ein Spieler beliebig viele Aktien verkaufen und/oder eine Aktie kaufen.
+Eine oder beide Aktionen können nur in dieser Reihenfolge durchgeführt werden.
+
+Will ein Spieler weder Aktien kaufen noch verkaufen, so passt er.
+
+Im Verlauf einer Aktienrunde kann ein Spieler durchaus mehrere Spielzüge zum verkaufen/kaufen/pas-
+sen haben.
+
+Die Aktienrunde endet wenn alle Spieler nacheinander reihum gepasst haben.
+
+Solange noch Privatpapiere zum Kauf ausliegen (nur zu Beginn einer Partie möglich), kann man nur
+diese kaufen.
+
+Sind alle Privatpapiere gekauft worden, stehen nacheinander Aktien aus 3 Gruppen zum Kauf zur
+Verfügung, und zwar nach folgenden Kriterien:
+
+« Gruppe 1 kommt ins Spiel sobald alle Privatpapiere verkauft wurden.
+= Gruppe 2 kommt ins Spiel sobald alle Papiere aus Gruppe 1 verkauft wurden.
+=» Gruppe 3 kommt ins Spiel sobald alle Gesellschaften aus Gruppe 2 eröffnet wurden.
+
+Die erste erhältliche Aktie ist immer eine Direktoraktie.
+Der Spieler der die Direktoraktie kauft, kann den Ausgabepreis der Aktien dieser Gesellschaft festle-
+gen. Folgende Kurse stehen zur Auswahl:
+
+” 70 inder sechsten Reihe der Aktienkurstafel
+" 75 inder fünften Reihe der Aktienkurstafel
+= 80 inder vierten Reihe der Aktienkurstafel
+= 85 inder dritten Reihe der Aktienkurstafel
+” 92 inder zweiten Reihe der Aktienkurstafel
+» 100 inder ersten Reihe der Aktienkurstafel
+
+Ein Spieler kann ein neues Papier von der Bank zum Ausgabekurs kaufen.
+
+Ein Spieler kann ein altes Papier aus dem Bankpool zum aktuellen Kurs kaufen.
+
+Der Kursmarker auf der Aktienkurstabelle zeigt immer den Wert eines 10% Anteils.
+
+Der Preis für 5% Aktien wird immer aufgerundet, sowohl beim Kauf als auch beim Verkauf. (bei 2x 5%
+Aktien entfällt die Rundung!)
+
+Aktien einer Gesellschaft, die man selbst bereits in der gleichen Aktienrunde verkauft hat, dürfen in
+dieser Aktienrunde von diesem Spieler nicht mehr gekauft werden. Erst in der nächsten Aktienrunde
+bietet sich für diesen Spieler wieder die Gelegenheit, Aktien dieser Gesellschaft zu kaufen.
+

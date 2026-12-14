@@ -1,0 +1,76 @@
+13. Spielende
+e Allgemeines
+- Es wird immer die laufende Serie von 2 Betriebsrunden zu Ende gespielt.
+Nach der letzten Betriebsrunde müssen alle Gesellschaften ihre Schuldscheine zurückzahlen. Reicht
+das Betriebskapital der Gesellschaft zum zurückzahlen der Schuldscheine nicht aus, so haftet der Di-
+rektor mit seinem Privatvermögen. Eventuell notwendige Aktienverkäufe verändern die Kurse der Ge-
+sellschaften nicht mehr.
+
+e Zeitpunkt
+e Das Spiel endet wenn eine der folgenden Bedingungen erfüllt ist:
+- Es befindet sich kein Geld mehr in der Bank.
+- Der Kursmarker einer Gesellschaft hat den markierten Bereich auf der Kurstabelle erreicht (Kurs >330)
+(die Bedingungen sind auch dann erfüllt, wenn zu einem späterer Zeitpunkt, (z.B. durch den Kauf ei-
+ner Lok) wieder Geld in der Bank sein sollte und auch wenn der Kursmarker den markierten Bereic,h
+durch einsparen, wieder verlassen sollte).
+
+e Abrechnung
+- Alle Spieler zählen nun ihr Geld und ermitteln den Wert ihrer Aktien.
+- Der Spieler mit dem größten Vermögen (Geld und Aktienwert) gewinnt das Spiel.
+Gesellschaftsvermögen in Form von Loks oder Betriebskapital hat für den Spielausgang keine Bedeu-
+tung. Privatpapiere sind wertlos
+
+Gesellschaftsübersicht
+
+Gruppe Direktor Name Bahnhof Heimat Bonus 1 Bonus 2 Bonus 3
+0/40/80/120 100/+30 200/+60 300/+100
+
+1 30% CP 4 Mtl Toronto Thunder Bay V/P/S/L
+
+1 30% NYH 4 NY Chicago New Orleans V/P/S/L
+
+1 30% NY 4 NY V/PISI/L
+
+2 20% CPR 4 Sac Y ® 3
+
+2 20% UP 4 Om h% w =
+
+2 20% ATS 4 Chi New Orleans Santa Fe —
+
+2 20% SP 4 NO El Paso VIPISIL —
+
+3 20% NP 4 Ms Chicago VIPIS/L —
+
+3 20% CN 4 Win Regina VI/IPISI/IL
+
+3 20% TP 4 Dal El Paso VI/PISIL _
+
+3 30% ORN 4 Po — — —_
+
+3 30% WP 4 SF — — _
+
+3 30% GMO 4 Mob —_ — —
+
+Startkapital / Aktienlimit
+
+Spieler 3 4 5 6 7 Bank
+Startkapital 750 600 500 440 400 12.000 $
+Aktienlimit 27 22 18 15 13
+Loks: Anzahl Preis verschrottet durch Kauf der
+
+2/2E 7 100/150 $ 4/4E Lok
+
+3/3E 6 200/300 $ 6/6E Lok
+
+4l4E 5 300/400 $ 8 Lok
+
+5/5E 4 550/700 $
+
+6/6E 3 650/800 $
+
+TITE 2 750/900 $
+
+8 x 900 $
+
+© Helmut Ohley im September 2015
+

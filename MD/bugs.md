@@ -14,33 +14,52 @@ Do not delete entries — the history is the value.
 ## Summary
 
 ```
-Open: 4   Fixed: 21   Won't fix: 0   Total: 25
+Open: 5   Fixed: 21   Won't fix: 0   Total: 26
 ```
 
 ---
 
 ## Open
 
+### BUG-026 — upstream `CORP_BONUSES` and Golden Spike event diverge from the rules
+
+- **Date:** 2026-12-14
+- **Status:** OPEN — fixed on `1862_usa_canada_pH_v2` (not yet upstream; branch is 657 behind master)
+- **Severity:** HIGH — wrong revenue/cash for most corporations
+- Rule: Golden Spike rules §13 *Gesellschaftsübersicht* (p.12, photo `20251229_084839.jpg`) and §5 *Bonusrouten* (p.4, photo `20251229_084554.jpg`). The TP charter (`1862-Rest-2025.pdf` p.13) and the other charters agree.
+- Upstream master (after #12788/#13249) has the old pC table:
+  - CPR has Omaha, UP has New Orleans/El Paso — rules give CPR/UP only the SLC bonus (+50/+30).
+  - NYC missing (rules: Montreal / Chicago / V/P/S/L). NYH missing V/P/S/L 300/+100.
+  - ATS has V/P/S/L 200 — rules: New Orleans 100/+30, Santa Fe 200/+60.
+  - SP missing (rules: El Paso 100/+30, V/P/S/L 200/+60).
+  - NP missing V/P/S/L 200/+60. CN has V/P/S/L 100 + Regina 200 — rules: Regina 100/+30, V/P/S/L 200/+60.
+  - TP missing — see BUG-019.
+- `golden_spike_event!` pays $50 per 10% (see BUG-020), uses `percent / 10` (Opal float division, wrong for 5% after buyback), and calls `move_up` — rules say "Kurs … um 1 Feld nach rechts".
+- pH_v2 has the rule-correct table (except TP), no $50 payout, and `move_right`. Land it via the pE→pH rebase; add TP there.
+
 ### BUG-019 — TP El Paso bonus amount unconfirmed
 
 - **Date:** 2026-12-06
-- **Status:** OPEN
+- **Status:** OPEN — amount confirmed 2026-12-14, code not yet changed
 - **Severity:** MEDIUM — rule verification
 - Was a `FIXME` in `game.rb` `CORP_BONUSES` (removed in PR #13249 comment cleanup). TP El Paso entry is omitted until the amount is confirmed from the rulebook.
+- **Confirmed:** TP = El Paso 100/+30, V/P/S/L 200/+60 (rules §13 table; TP charter `1862-Rest-2025.pdf` p.13). Add to `CORP_BONUSES` with the BUG-026 fix.
 
 ### BUG-020 — GOLDEN_SPIKE_SHAREHOLDER_BONUS (50) unconfirmed
 
 - **Date:** 2026-12-06
-- **Status:** OPEN
+- **Status:** OPEN — confirmed wrong 2026-12-14; tracked in BUG-026
 - **Severity:** MEDIUM — rule verification
 - Was a `FIXME` in `game.rb` (removed in PR #13249 comment cleanup). Verify the amount against the rulebook.
+- **Rule (§5, photo `20251229_084554.jpg`):** no Golden Spike cash payout exists. Shareholders get $20 per 10% when *each* corp connects its own home to SLC (UP: Omaha–SLC, CPR: Sacramento–SLC). Completing Omaha–SLC–Sacramento only moves both share prices 1 step right. `GOLDEN_SPIKE_SHAREHOLDER_BONUS` must be removed (already gone on pH_v2).
 
 ### BUG-021 — operating_rounds per phase unverified
 
 - **Date:** 2026-12-06
-- **Status:** OPEN
+- **Status:** OPEN — fixed on `1862_usa_canada_p2_vpsl_tor` `35ef7aad2` (local, not yet PR'd); close when merged
 - **Severity:** LOW — rule verification
 - Was a `FIXME` above `PHASES` in `game.rb` (removed in PR #13249 comment cleanup). Sprint 16 notes say `operating_rounds: 2` was confirmed; close this once re-checked.
+- **Confirmed 2026-12-14:** "Nach einer Aktienrunde folgen immer 2 Betriebsrunden" (photo `20251229_084753.jpg`); the phase table *Auswirkungen durch den Kauf neuer Loks* (§9, photo `20251229_084713.jpg`) changes no OR count; §13: "Es wird immer die laufende Serie von 2 Betriebsrunden zu Ende gespielt." Upstream master still has 1/2/2/3/3/3/3.
 
 ### BUG-022 — Bonus marker cash-vs-permanent choice auto-selects :permanent
 

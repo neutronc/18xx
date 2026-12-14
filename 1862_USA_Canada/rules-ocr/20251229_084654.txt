@@ -1,0 +1,95 @@
+. NIS eIanN der nicht völlig von fremden Bahnhofsmarkern besetzt ist, kann durchfahren
+
+° Keine Strecke darf das gleiche Stück Gleis (und sei es noch so klein) mehrfach beinhalten. Ge-
+trennte Gleise auf demselben Plättchen dürfen jedoch bei derselben Fahrt benutzt werden,
+
+. Eine Strecke, die in einen Bahnhof hinein führt, kann diesen auf einer beliebigen anderen Strecke
+wieder verlassen.
+
+® Besitzt eine Gesellschaft mehr als eine Lok, muss jede auf einer vollkommen separater Strecke
+fahren. Auf Bahnhöfen können die Strecken einander treffen oder überkreuzen, sofern jeweils ge-
+trennte Gleise benutzt werden. Abzweigungen, z.B. auf grünen Plättchen, dürfen deshalb je Spiel-
+zug nur von jeweils einer Lok benutzt werden, da auf ihnen zwei Gleise zu einem verschmelzen.
+
+Einfahrergebnis berechnen
+® Das Einfahrergebnis jeder Gesellschaft wird von der Bank ausgezahlt.
+e Das Einfahrergebnis einer Gesellschaft ist die Summe der Ergebnisse aller Loks zuzüglich aller
+eventuell in der Route enthaltenen Boni,
+D Das Ergebnis einer Lok ist die Summe der Werte aller angefahrenen Bahnhöfe und Haltepunkte.
+Die roten Femverbindungen haben unterschiedliche Werte. Der erste angegebene Wert gilt wäh-
+rend der gelben und grünen Phase, der zweite Wert gilt für die braune und graue Phase.
+° _Fernverbindungen sind zwingend Endstation.
+° Alleine der Direktor entscheidet, ob das Einfahrergebnis bar an die Aktionäre ausbezahlt wird oder
+ob es komplett als Betriebskapital eingespart wird.
+e _ Befinden sich Aktien in Gesellschaftsbesitz, wird der zurückgekaufte Aktienanteil genauso behan-
+delt, als ob sich die Anteile in Spielerhand befinden würden.
+° Wenn Aktiengesellschaften Dividende ausbezahlen, erhält jeder Spieler den prozentualen Anteil
+vom Einfahrergebnis, den er in Aktienanteilen besitzt. Bei 5% Stückelungen wird die Ausschüttung
+je Anteil zu Gunsten des Spielers aufgerundet. Bei einer Ausschüttung von 150$ erhält jeder 5%
+Anteil 8$ ausbezahlt, die Gesellschaft erhält für ihren 50% Anteil 70$ ins Betriebskapital.
+e Anteile, die noch nicht verkauft wurden oder sich im Bankpool befinden, zahlen ihre Dividende an
+die Bank (da die Dividende sowieso von der Bank ausbezahlt wird, verbleibt das Geld für diese
+Aktien einfach in der Bank).
+
+Aktienkursveränderungen in den Betriebsrunden
+
+e _Hateine Gesellschaft Dividende ausbezahlt, so steigt der Kurs. Dazu wird der Kursmarker auf der
+Aktienkurstabelle um ein Feld nach rechts gerückt. Steht der Kurs seitlich an, so wird er um ein
+Feld nach oben gerückt.
+
+e _Hateine Gesellschaft eingespart, fällt der Kurs. Dazu wird der Kursmarker um ein Feld nach links
+gerückt. Steht der Kursmarker schon seitlich an, so wird er um ein Feld nach unten gerückt.
+
+e Wenn ein Marker bei einer Kursveränderung in ein besetztes Feld gerückt werden muss, wird der
+gerade bewegte Marker immer unter die bereits dort liegenden Marker geschoben.
+
+°e Sinnvoll ist es, die Kursmarker von Gesellschaften, die in der Betriebsrunde schon agiert haben
+umzudrehen, damit man weiß, welche Gesellschaften schon an der Reihe waren und welche
+nicht. Bei diesem Verfahren muss ein Marker, der auf ein bereits besetztes Feld kommt obenauf
+gelegt werden. Wenn alle Gesellschaften an der Reihe waren, werden alle Kursmarker wieder um-
+
+gedreht.
+
+© KaufvonLoks
+
+Allgemeines
+
+Loks werden am Ende des Spielzugs jeder Gesellschaft gekauft (danach folgt nur noch, falls der Direk-
+
+tor dies möchte, ein Aktienrückkauf).
+
+Neue Loks werden von der Bank gekauft. Der Kaufpreis ist auf dem Lokkärtchen aufgedruckt.
+
+‚Jedes Lokkärtchen ist in 2 Ausführungen kaufbar, als normale Lok oder als E-Lok (Rückseite). i
+
+Es können auch Loks von anderen Gesellschaften gekauft werden die den gleichen Spieler als Direk-
+
+tor haben. Der Preis ist frei, muss aber öffentlich bekannt gegeben werden.
+
+Ein Lokhandel zwischen Gesellschaften mit verschiedenen Direktoren ist nicht erlaubt. ;
+
+Der Handel mit Loks kann immer nur stattfinden, wenn die kaufende Gesellschaft in der Betriebsrunde
+
+agiert.
+
+Es können nacheinander mehrere Loks gekauft werden. h : :
+
+Jede Gesellschaft, die sich in Betrieb befindet und eine Strecke besitzt, muss am Ende ihrer Betriebs-
+
+runde eine Lok besitzen.
+
+Die neuen Loks müssen in aufsteigender Reihenfolge gekauft werden. i :
+
+Von der aktuellen Phase ist abhängig wie viele Loks eine Gesellschaft besitzen darf (siehe X. Auswir-
+den Kauf neuer Loks » l.oklimit). i
+
+Bun, ER hes die bereits ihr Maximum an Loks besitzt, darf auch dann keine neue Lok kaufen,
+
+wenn durch diesen Kauf eigene Loks verschrottet werden und die Gesellschaft dadurch wieder in die
+
+bten Grenzen gelangen würde. ' .
+ee die aufgrund eines Phasenwechsels überzählig sind, müssen ersatzlos abgegeben werden und
+
+ehen aus dem Spiel.
+Yes können nie an die Bank zurück verkauft werden.
+

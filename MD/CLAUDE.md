@@ -9,7 +9,10 @@ Read this file then `MD/inwork.md`. Do not proceed until both are read.
 **1862 Golden Spike** — 18xx-style train game on the `18xx.games` Ruby/Sinatra engine. In-progress (`:prealpha`).
 
 - Engine: `~/18xx/18xx/` (branch: `1862_GS`)
-- Rules: `~/18xx/1862-shares-2025.pdf` · `~/18xx/1862-Rest-2025.pdf`
+- Rules (Golden Spike, German): photos `~/18xx-docs/docs/18xx-Doku/1862_USA_Canada/*.jpg`; searchable OCR in
+  `~/18xx-docs/1862_USA_Canada/rules-ocr/ALL.txt` (grep it, then check the photo before citing)
+- Components (trains, tiles, privates, charters, market, shares): `~/1862-Rest-2025.pdf` · `~/1862-shares-2025.pdf`
+- `1862_rules_complete.pdf` (Downloads) is the **original 1862** (Erie, 4–7 players) — NOT the variant implemented here
 - Game dir: `~/18xx/18xx/lib/engine/game/g_1862_usa_canada/`
 
 ---

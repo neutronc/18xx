@@ -1,0 +1,66 @@
+Sonstiges
+
+- Nun werden die Privatpapiere 1-8 ausgelegt und die restlichen Aktien auf dem Bogen für „unverkaufte
+Aktien“ bereitgelegt.
+
+Grundsätzlich müssen während des Spiels neue (bisher noch nicht gekaufte) Aktien deutlich von alten
+
+Aktien (die sich bereits einmal im Besitz eines Spielers befunden haben) getrennt bleiben. Alte Aktien
+
+gehören in den „Bankpool“ der bei Spielstart noch leer ist.
+
+Lokkärtchen und gelbe Gleisplättchen werden ebenfalls schon bald benötigt. Die gelben Gleisplättchen
+
+legt man sortiert neben dem Spielplan aus, so dass man gleich sehen kann was es an Kurven, Gera-
+
+den und Städten gibt.
+
+- Von den Lokkärtchen kommen die 2/2E in das Feld verfügbare Loks (auf der Kurstabelle). Die übrigen
+Loks werden sortiert (obenauf die 3/3E, darunter die 4/4E usw. bis hin zu den 8er Loks) und in das
+Feld nicht verfügbare Loks gelegt. Sind die verfügbaren Loks verkauft legt man jeweils die nächste
+Sorte nach.
+
+- Die Besitzbogen für die Aktiengesellschaften werden bereitgelegt. Auf diesen Bögen befindet sich
+während des Spiels der gesamte Besitz einer Gesellschaft wie Loks, Betriebskapital, Bahnhofsmarker
+und evil. zurückgekaufte Aktien (immer 50%) und Schuldscheine. Das Betriebskapital einer Gesell-
+schaft muss immer streng von jeglichem Geld das die Spieler oder andere Gesellschaften besitzen ge-
+trennt bleiben.
+
+- Gegen Ende des Spiels in 4-5 Stunden ist es hilfreich wenn man Papier, Stift und einen Taschenrech-
+ner griffbereit hat.
+
+3. Erste Aktienrunde
+Startspieler ist der Spieler mit dem zugelosten Zahlenkärtchen mit der Nummer 1.
+Grundsätzlich kann man jeweils nur 1 Papier kaufen, bieten oder passen. Hat man das getan, ist der Zug
+beendet und der nächste Spieler im Uhrzeigersinn an der Reihe.
+In der ersten Aktienrunde sind zunächst nur die Privatpapiere 1-8 erhältlich. Man kann entweder das Papier
+mit dem niedrigsten aufgedruckten Preis kaufen oder auf eines der folgenden Papiere mind. 5$ mehr bieten
+als der aufgedruckte Preis oder als das bisher höchste Gebot. Solange man das höchste Gebot auf ein Pri-
+vatpapier abgegeben hat, ist das Geld dort gebunden. Wird man jedoch überboten erhält man sein Geld
+zurück und kann weitere Gebote auf andere Papiere abgeben. Auch wenn man das gebotene Geld zurück
+erhält kann man an der anschließend stattfindenden Versteigerung des Papiers teilnehmen (Voraussetzung
+dafür ist natürlich im Moment der Versteigerung genügend Geld zu besitzen).
+Ist das Privatpapier 1 noch nicht gekauft worden und alle Spieler haben einmal in Folge gepasst, so wird
+das Privatpapier 1 dem nächsten Spieler um 5$ billiger angeboten. Der erste Spieler dem das Papier für 0$
+angeboten wird, muss das Papier nehmen (dies bringt keinen Nachteil mit sich).
+Ist auf das Papier, von den noch im Angebot befindlichen, mit dem niedrigsten aufgedruckten Preis genau
+ein Gebot abgegeben worden, erhält es sofort der Spieler der geboten hat. Sind mehrere Gebote auf ein
+Papier abgegeben worden, wird das Papier unter diesen Spielern versteigert. Der Spieler mit dem niedrigs-
+ten Gebot kann nun um mind. 5$ erhöhen oder passen (durch passen scheidet man aus der Versteigerung
+aus). So geht es nun im Uhrzeigersinn reihum, bis nur noch ein Spieler übrigbleibt.
+Der Kaufpreis wird sofort bei Erhalt des Papiers an die Bank entrichtet.
+Verkäufe sind in der ersten Aktienrunde nicht möglich.
+Sind alle Privatpapiere gekauft worden, stehen die Aktien der 1.Gruppe (NYH, NYC, CP) zum Kauf zur Ver-
+fügung.
+Sollten noch unverkaufte Privatpapiere vorhanden sein, so müssen diese erst in den folgenden Aktienrun-
+den gekauft werden bevor andere Aktien zur Verfügung stehen. In diesem Fall besteht die Operationsrunde
+nur aus dem ausbezahlen der festen Einnahmen der in Spielerhand befindlichen Privatpapiere und es
+schließt sich sofort die nächste Aktienrunde an.
+Wenn alle Spieler in Folge einmal gepasst haben und sich die Privatbahn Nr. 1 in Spielerhand befindet, en-
+det die erste Aktienrunde. Der Spieler links vom zuletzt agierenden Spieler erhält die Startspieler-Karte.
+Diese Karte zeigt an, dass der Spieler in der nächsten Aktienrunde als erster handeln darf.
+Es wird festgestellt von welchen Gesellschaften sich mindestens 60% der Aktienanteile in Spielerhand be-
+finden (über die Privatpapiere verteilte Aktien zählen mit, später im Spiel zählen auch Aktien im Bankpool
+dazu), diese Gesellschaften sind in Betrieb (siehe XIIl. Inbetriebnahme von Gesellschaften).
+Es folgt eine Betriebsrunde. Das Spiel befindet sich in Phase 1 (Gelbe Phase).
+

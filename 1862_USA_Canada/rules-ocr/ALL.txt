@@ -1,0 +1,1821 @@
+# Golden Spike (1862 USA & Canada) rules — tesseract OCR (deu) of docs/18xx-Doku/1862_USA_Canada/*.jpg
+# OCR is imperfect (tables, card scans); check the photo before citing.
+
+===== 20251229_084418.jpg =====
+Golden Spike una a
+ein Spiel von Helmut Ohley ig
+Abraham Liincaln unterzeichriet 1862 den Vertrag, der zwei privaten Eisenbahngesellschaften erlaubt, mit dern Bau der
+Se ee eechtirhenntlet Aktienspiel für 3 bis 7 Personen. Es basiert auf dem Spiel 1829 von Francis
+
+Spike ist ein Eisenbahnbau- und
+ara und dem Spiel 1862 von Helmut Ohley. Historische Vorgaben wurden teilweise berücksichtigt. An anderen
+
+Stellen soll und muss die Geschichte neu geschrieben werden.
+
+ichni
+1. Allgemeines > : en z
+2. Spielvorbereitungen
+e Sitzreihenfolge Seite 2
+e  Startkapital u.
+e Sonstiges Seite 2
+3. Erste Aktienrunde Seite i
+4. Privatbahnen i Sehe
+e Allgemeines Seite 3
+e Besonderheiten Seite 4
+5. Aktiengesellschaften ze 4
+e Allgemeines Seite 4
+® _Bonusrouten Seite 4
+e Direktor Seite 5
+e _ Direktorwechsel Seite 5
+6. Betriebsrunden (Operationsrunden -> OR) Seite 5
+© Allgemeines Seite 5
+e _ Reihenfolge innerhalb einer Betriebsrunde Seite 5
+© Ablauf des Spielzugs einer Gesellschaft Seite 5
+7. Streckenbau Seite 5
+© Legen von Gleisplätichen Seite 5
+® Austausch von Gleisplättchen Seite 6
+8. Bahnhöfe errichten Seite 6
+9. Lokomotiven Seite 6
+e Allgemeines Seite 6
+e Betrieb der Loks Seite 6
+« Allgemeines Seite 7
+®  Einfahrergebnis berechnen Seite 7
+®  Aktienkursveränderungen Seite 7
+e KaufvonLoks Seite 8
+® Allgemeines Seite 8
+° Auswirkungen durch den Kauf neuer Loks Seite 9
+10. Aktienrückkauf Seite 9
+e Allgemeines Seite 9
+e Abwicklung 2 Seite 9
+e Beispiel Seite 10
+11. Aktienrunden Seite 10
+e Allgemeines Seite 10
+e Beirenfolge Seite 10
+© _Aktienkursveränderung am Ende einer Aktienrunde -> AR Seite 10
+12. Der Spielzug eines Spielers in der Aktienrunde Seite 11
+© Allgemeines Seite 11
+e Be von Aktien Seite 11
+o onopolgebühren N Seite
+e _Papierlimit (Aktienlimit) Seite 2
+© Inbetriebnahme einer Aktiengesellschaft f Seite 12
+a x
+e nn von Aktien ei Seite 12
+enkursveränderung durch Verkauf Seite 12
+13. Spielende i
+432 Ay ; Seite 12
+ne, ale Seite 12
+: et Seite 12
+rg Seite 12
+
+
+===== 20251229_084440.jpg =====
+Der Spieler d BE Allgemeines
+er, er am nde des Spiels das meiste Geld und den größten Aktienwert besitzt, ist der Gewinner.
+
+Seel se liegen einfache Mechanismen zu Grunde. Die gelben, grünen, braunen und grauen Gleisplätt-
+a ind dazu da, um auf dem Spielplan ein Streckennetz zu errichten. Wie im richtigen Bahnbetrieb verbinden
+
+Ie Gleise auch im Spiel Bahnhöfe bzw. Städte miteinander. Die Lokomotiven (Lokkärtchen) fahren symbolisch
+von einem Bahnhof zum nächsten und damit Geld ein. Die (gedachten) Fahrgäste zahlen für die Reise. Je mehr
+und je größere Bahnhöfe eine Lok anfährt, umso mehr Geld bringt sie der Gesellschaft bzw. den Aktionären ein,
+Im Spiel besitzen Sie und ihre Mitspieler Privatpapiere (P1 bis P8) und Aktien von bis zu 13 Aktiengesellschaf-
+
+ten. Die Gesellschaften gehören den Aktionären, von denen einer der Direktor ist. Nur der Direktor bestimmt wie
+die Gesellschaft agiert.
+
+Wenn Sie das Spielmaterial vor sich ausgebreitet haben, sollten Sie folgendes sehen.
+1 Spielplan
+
+1 Aktienkurstabelle
+
+1 Tabelle das aktuelle Einfahrergebnis der Gesellschaften festzuhalten.
+
+1 Übersichtsbogen über die Phasen des Spiels
+
+1 Ablage für verkaufte Aktien (Bankpool)
+
+1 Ablage für bisher unverkaufte Aktien
+
+85 gelbe Teile
+
+51 grüne Teile
+
+26 braune Teile
+
+7 graue Teile
+
+1 graues Extrateil (Toronto)
+
+33 Lokkärtchen
+
+15 Bonds
+
+8 Privatbahnen (1-8)
+
+60 Aktien von 6 Gesellschaften (je Ges. 1x 30%/10% Direktor, 7x 10%/5%, 1x 5%, 1x 50%)
+Aktien von 7 Gesellschaften (je Ges. 1x 20%/10% Direktor, 8x 10%, 1x 50%)
+
+10 Papiere mit 0 Dividende für (Aktienrückkauf) (theoretisch werden bis zu 13 benötigt)
+?? Schuldscheine (für Aktienrückkauf)
+
+52 Bahnhofs-Marker (je Gesellschaft 4)
+
+13 Marker um den Ausgabekurs der Aktien zu markieren
+
+13 Marker um den aktuellen Aktienkurs zu markieren
+
+13 Marker um das aktuelle Einfahrergebnis der Gesellschaften festzuhalten.
+
+1 Marker um den Wechsel zwischen Aktien- und Betriebsrunden zu markieren
+
+20 Bonusplättchen
+
+13 Besitzbogen für die Aktiengesellschaften
+
+Spielgeld (12.000$)
+
+Startspieler-Karte
+
+Zahlenkärtchen zum losen der Sitzreihenfolge
+
+Spielregel
+
+Kurzregel mit den Besonderheiten dieser Variante ???
+
+.. . 1, 01 0 81 0 0 0 0 8 8 8 8 HF FT 0 0—
+S
+o
+
+N Er S
+
+2. Spielvorbereitungen
+e _ Sitzreihenfolge
+- Die Sitzreihenfolge wird ausgelost. Je nach Spielerzahl nimmt man die Zahlenkärtchen mit den Zahlen
+1 - 7. Dann setzt man sich im Uhrzeigersinn den Zahlen entsprechend und der Spieler mit der Nr. 1
+‘ beginnt das Spiel.
+- Ein Spieler wird zum Bankhalter bestimmt. Er sollte neben sich noch genügend Platz haben, um das
+Geld der Bank (12.000$) und weiteres Spielmaterial auszulegen.
+
+- Das Startkapital wird entsprechend der Spielerzahl verteilt.
+- Jeder Mitspieler erhält bei : EREN AON RN
+
+3 Spielern 750 $
+EEE ae) 600 $
+: 5 Spielern 500 $
+
+
+===== 20251229_084501.jpg =====
+Sonstiges
+
+- Nun werden die Privatpapiere 1-8 ausgelegt und die restlichen Aktien auf dem Bogen für „unverkaufte
+Aktien“ bereitgelegt.
+
+Grundsätzlich müssen während des Spiels neue (bisher noch nicht gekaufte) Aktien deutlich von alten
+
+Aktien (die sich bereits einmal im Besitz eines Spielers befunden haben) getrennt bleiben. Alte Aktien
+
+gehören in den „Bankpool“ der bei Spielstart noch leer ist.
+
+Lokkärtchen und gelbe Gleisplättchen werden ebenfalls schon bald benötigt. Die gelben Gleisplättchen
+
+legt man sortiert neben dem Spielplan aus, so dass man gleich sehen kann was es an Kurven, Gera-
+
+den und Städten gibt.
+
+- Von den Lokkärtchen kommen die 2/2E in das Feld verfügbare Loks (auf der Kurstabelle). Die übrigen
+Loks werden sortiert (obenauf die 3/3E, darunter die 4/4E usw. bis hin zu den 8er Loks) und in das
+Feld nicht verfügbare Loks gelegt. Sind die verfügbaren Loks verkauft legt man jeweils die nächste
+Sorte nach.
+
+- Die Besitzbogen für die Aktiengesellschaften werden bereitgelegt. Auf diesen Bögen befindet sich
+während des Spiels der gesamte Besitz einer Gesellschaft wie Loks, Betriebskapital, Bahnhofsmarker
+und evil. zurückgekaufte Aktien (immer 50%) und Schuldscheine. Das Betriebskapital einer Gesell-
+schaft muss immer streng von jeglichem Geld das die Spieler oder andere Gesellschaften besitzen ge-
+trennt bleiben.
+
+- Gegen Ende des Spiels in 4-5 Stunden ist es hilfreich wenn man Papier, Stift und einen Taschenrech-
+ner griffbereit hat.
+
+3. Erste Aktienrunde
+Startspieler ist der Spieler mit dem zugelosten Zahlenkärtchen mit der Nummer 1.
+Grundsätzlich kann man jeweils nur 1 Papier kaufen, bieten oder passen. Hat man das getan, ist der Zug
+beendet und der nächste Spieler im Uhrzeigersinn an der Reihe.
+In der ersten Aktienrunde sind zunächst nur die Privatpapiere 1-8 erhältlich. Man kann entweder das Papier
+mit dem niedrigsten aufgedruckten Preis kaufen oder auf eines der folgenden Papiere mind. 5$ mehr bieten
+als der aufgedruckte Preis oder als das bisher höchste Gebot. Solange man das höchste Gebot auf ein Pri-
+vatpapier abgegeben hat, ist das Geld dort gebunden. Wird man jedoch überboten erhält man sein Geld
+zurück und kann weitere Gebote auf andere Papiere abgeben. Auch wenn man das gebotene Geld zurück
+erhält kann man an der anschließend stattfindenden Versteigerung des Papiers teilnehmen (Voraussetzung
+dafür ist natürlich im Moment der Versteigerung genügend Geld zu besitzen).
+Ist das Privatpapier 1 noch nicht gekauft worden und alle Spieler haben einmal in Folge gepasst, so wird
+das Privatpapier 1 dem nächsten Spieler um 5$ billiger angeboten. Der erste Spieler dem das Papier für 0$
+angeboten wird, muss das Papier nehmen (dies bringt keinen Nachteil mit sich).
+Ist auf das Papier, von den noch im Angebot befindlichen, mit dem niedrigsten aufgedruckten Preis genau
+ein Gebot abgegeben worden, erhält es sofort der Spieler der geboten hat. Sind mehrere Gebote auf ein
+Papier abgegeben worden, wird das Papier unter diesen Spielern versteigert. Der Spieler mit dem niedrigs-
+ten Gebot kann nun um mind. 5$ erhöhen oder passen (durch passen scheidet man aus der Versteigerung
+aus). So geht es nun im Uhrzeigersinn reihum, bis nur noch ein Spieler übrigbleibt.
+Der Kaufpreis wird sofort bei Erhalt des Papiers an die Bank entrichtet.
+Verkäufe sind in der ersten Aktienrunde nicht möglich.
+Sind alle Privatpapiere gekauft worden, stehen die Aktien der 1.Gruppe (NYH, NYC, CP) zum Kauf zur Ver-
+fügung.
+Sollten noch unverkaufte Privatpapiere vorhanden sein, so müssen diese erst in den folgenden Aktienrun-
+den gekauft werden bevor andere Aktien zur Verfügung stehen. In diesem Fall besteht die Operationsrunde
+nur aus dem ausbezahlen der festen Einnahmen der in Spielerhand befindlichen Privatpapiere und es
+schließt sich sofort die nächste Aktienrunde an.
+Wenn alle Spieler in Folge einmal gepasst haben und sich die Privatbahn Nr. 1 in Spielerhand befindet, en-
+det die erste Aktienrunde. Der Spieler links vom zuletzt agierenden Spieler erhält die Startspieler-Karte.
+Diese Karte zeigt an, dass der Spieler in der nächsten Aktienrunde als erster handeln darf.
+Es wird festgestellt von welchen Gesellschaften sich mindestens 60% der Aktienanteile in Spielerhand be-
+finden (über die Privatpapiere verteilte Aktien zählen mit, später im Spiel zählen auch Aktien im Bankpool
+dazu), diese Gesellschaften sind in Betrieb (siehe XIIl. Inbetriebnahme von Gesellschaften).
+Es folgt eine Betriebsrunde. Das Spiel befindet sich in Phase 1 (Gelbe Phase).
+
+
+===== 20251229_084523.jpg =====
+Doch sehen wir zuerst einmal was man alles erworben hat.
+
+=
+—
+
+SRNANPRUNDT
+
+13.
+*abweichend von den normalen Regeln darf die CP in ihrem allerersten Bauzug bis zu 4 gelbe Gleisteile in Kanada legen!
+
+Allgemeines Nr. Name Preis Dividende
+Die Privatbahnen P1 Butterfield Overland Mail 20 5
+
+P2 Toronto Steamship Company 50 10
+
+pP3 Bahnhoflizenz? 75 15
+
+P4 Rocky Mountain Company 100 20
+
+P5 Pacific Steamship Company 140 25
+
+P6 First New York Steamship C. 180 30
+
+P7 Sacramento - Omaha Company 220 35/15
+
+P8 New Haven Steamship Company 270 40
+
+Besonderheiten
+
+Allgemeines
+
+Gruppe
+. Kürzel Name Direktor Heimat Bahnhöfe Bonus
+NYH New York New Haven 1 / 30% New York 4 300/200/100
+NYC New York Central 1 130% New York 4 300/200/100
+CP” Canadian Pacific 1/30% Montreal 4 300/200/100
+CPR Central Pacific Railroad 2/20% Sacramento 4 5
+UP Union Pacific 21 20% Omaha 4 ag:
+ATS Atchison Topeka&SFe 2/20% Chicago 4 200/100
+SP Southern Pacific 2 120% New Orleans 4 200/100
+NP Northern Pacific 31/20% Minneapolis 4 200/100
+CN Canadian National 3/20% Winnipeg 4 200/100
+‚. WP Western Pacific 3/20% San Francisco E 200/100
+. ORN Oregon Railroad & Nav. 3/30% Seattle 4 _
+TP Texas Pacific 3/30% Dallas 4 E=
+GMO Gulf Mobile & Ohio 31/30% Mobile 4 _
+
+4. Privatbahnen
+
+Diese Privatbahnen sind Papiere mit festem Einkommen, welches dem Besitzer zu Beginn jeder Be-
+triebsrunde von der Bank ausbezahlt wird.
+
+Sie legen (in der Regel) weder Gleisplättchen noch besitzen und betreiben sie Loks.
+
+Privatbahnen sind unverkäuflich.
+
+Privatbahnen sind am Ende des Spiels wertlos.
+
+Privatbahnen können jederzeit freiwillig geschlossen werden (auch in der Aktienrunde).
+
+Privatbahnen schließen durch den Einsatz ihrer Sondereigenschaften oder wie nachfolgend beschrie-
+ben.
+
+Der Besitzer der P1 (BOM) hat außer den festen Einnahmen keine weiteren Vorteile.
+
+Der Besitzer der P2 (TOR) kann jederzeit (auch in der Aktienrunde) das spezielle Gleisteil „Toronto“ le-
+gen (auch vor der grauen Phase). Mit dieser Aktion wird die 2 geschlossen. Dies ist auch die einzige
+Möglichkeit das Privatpapier 2 freiwillig zu schließen.
+
+Der Besitzer der P3 (BHL?) darf
+
+Der Besitzer der P4 (RMC) kann, wenn er als Direktor einer Aktiengesellschaft in einer Betriebsrunde
+agiert, ein gelbes Gleisteil zusätzlich und falls kostenpflichtig um bis zu 80$ billiger bauen. Mit dieser
+Aktion wird P4 geschlossen.
+
+Der Besitzer der P5 (PSC) erhält eine 10% Aktie der WP. Die P5 wird geschlossen sobald die WP zum
+ersten Mal Dividende ausbezahlt.
+
+Der Besitzer der P6 (FNY) erhält zwei 10% Aktien der NYC. Die P6 wird geschlossen sobald die NYC
+zum ersten Mal Dividende ausbezahlt.
+
+Der Besitzer der P7 (SOC) erhält eine 10% Aktie der CPR und eine 10% Aktie der UP. Ist eine von bei-
+den Gesellschaften eröffnet, reduziert sich die Ausschüttung auf 15$. Die P7 wird geschlossen sobald
+beide Gesellschaften eröffnet wurden.
+
+Der Besitzer der P8 (NHSC) erhält die 30% Direktor-Aktie der NYH. (Der Direktor muss sofort den
+Ausgabekurs für weitere NYH Aktien festlegen, in der Regel wird dieser Kurs 100 sein). Die P8 wird
+
+geschlossen sobald die NYH eröffnet wurde (unter Umständen ohne jemals Privateinnahmen ausbe-
+zahlt zu haben).
+
+5. Aktiengesellschaften
+
+Mit einer Aktie erwirbt ein Spieler prozentuale Anteile an einer Aktiengesellschaft.
+
+Die erste Aktie die von einer Gesellschaft verkauft wird ist immer die Direktor-Aktie.
+
+Der Käufer dieser Aktie legt den Ausgabekurs fest (siehe auch XIIl. Kauf von Aktien).
+
+Der Inhaber einer Aktie erhält während der Betriebsrunden Dividende ausbezahlt, sofern der Direktor
+nicht beschließt, dass die Gesellschaft einspart.
+
+Aktien können in den Bankpool verkauft werden.
+
+Am Spiel beteiligen sich folgende Aktiengesellschaften, die in 3 Gruppen nach und nach ins Spiel kom-
+men:
+
+
+===== 20251229_084554.jpg =====
+e _Bonusrouten
+
+- 8 Gesellschaften besitzen über den Spielplan verteilte Bonusmarker (siehe obige Tabelle), die be-
+stimmten Städten zugeordnet sind.
+
+Um diese Bonusmarker erstmalig zu aktivieren muss die entsprechende Stadt eine Gleisverbindung
+
+zur Heimatstadt der Gesellschaft besitzen und die Gesellschaft muss mit 1 Lok diese Strecke befahren
+
+(weder die Heimat- noch die Zielstadt muss Endstation sein).
+
+Entweder erhält die Gesellschaft erhält sofort das aufgedruckte Geld in ihr Betriebskapital und der Mar-
+
+ker geht aus dem Spiel.
+
+Alternativ kann sich die Gesellschaft entscheiden den Bonusmarker dauerhaft auf dem Spielpları zu
+
+belassen und so zu drehen dass +30/+60/+100 sichtbar ist. Der Bonus kann sofort (also bereits unmit-
+
+telbar nach der Aktivierung) zum Einfahrergebnis addiert werden. In jeder weiteren OR genügt es
+wenn die entsprechende Stadt Bestandteil einer Route der Gesellschaft ist, dann darf der angegebene
+
+Betrag auf dem Bonusmarker zum Einfahrergebnis addiert werden. Jeder Bonus kann jede OR nur 1x
+
+genutzt werden, auch wenn mehrere Loks die Stadt anfahren sollten. Allerdings können theoretisch bis
+
+zu 3 Boni Bestandteil der Route sein oder auch verschiedene Loks die Bedingungen für verschiedene
+
+Boni erfüllen.
+
+-  ** Die Gesellschaften UP und CPR besitzen spezielle Bonuseigenschaften:
+
+Sobald das gelbe Teil in Salt Lake City gebaut wurde wird von dieser Gesellschaft das Bonuspläfttchen
+nach SLC gelegt (mit +50 für diese Gesellschaft und +30 für die „andere Gesellschaft“). Die Gesell-
+schaften addierten ab sofort wenn SLC von einer oder mehren Loks angefahren wird den entsprechen-
+den Betrag zu ihrem Einfahrergebnis.
+
+- Sobald die UP eine Gleisverbindung von Omaha nach Salt Lake City (SLC) gebaut hat erhalten alle
+Aktionäre je 10% eine Sonderausschüttung von 20$.
+
+- Sobald die CPR eine Gleisverbindung von Sacramento nach Salt Lake City (SLC) gebaut hat erhalten
+alle Aktionäre je 10% eine Sonderausschüttung von 20$.
+
+- Sobald die Strecke von Omaha über SLC nach Sacramento fertiggestellt ist steigt der Kurs der beiden
+Gesellschaften um 1 Feld nach rechts (das ist immer in dem Moment wo auch die zweite Gesellschaft
+den Anschluss nach SLC erreicht hat).
+
+- Immer wenn eine der Gesellschaften eine permanente Lok von der Bank kauft steigt der Kurs der
+entsprechenden Gesellschaft um 1 Feld nach rechts auf der Kurstabelle.
+
+e Direktor
+- Jede Gesellschaft hat einen Direktor. Der Besitzer der Direktoraktie ist Direktor der entsprechenden
+Gesellschaft
+- Der Käufer dieser Aktie legt den Ausgabekurs fest (siehe hierzu auch XIll. Kauf von Aktien).
+- Allein der Direktor entscheidet darüber was eine Gesellschaft macht und was nicht.
+
+e _Direktorwechsel
+
+- Besitzt ein Spieler mehr prozentuale Anteile an einer AG (durch Kauf oder Verkauf) als der Direktor, so
+findet ein Direktorwechsel statt.
+
+- Bei Gleichheit gibt es keinen Direktorwechsel.
+
+- Der Spieler mit dem größten prozentualen Anteil an Aktien ist der neue Direktor. Haben nach einem
+Verkauf des Direktors, mehrere Spieler mehr Anteile, aber gleich viele Anteile, übernimmt der nächste
+Spieler links vom alten Direktor mit den entsprechenden Anteilen den Direktorposten.
+
+- Ein Direktor kann sein Amt nur dann freiwillig weitergeben, wenn er Aktien in den Bankpool verkauft.
+Dazu muss ein Mitspieler mindestens die Anzahl an Aktien seiner Gesellschaft besitzen, die der Direk-
+tor-Aktie entspricht (30% bzw. 20%, nach einem Aktienrückkauf 10%) und der alte Direktor muss Akti-
+en in den Bankpool verkaufen dürfen.
+
+- Beispiel: Spieler A, der Direktor besitzt 40%, davon eine 30% Aktie, Spieler B besitzt 30%, im Bank-
+pool befinden sich30% bzw. 3 Anteile. Spieler A kann jetzt 20% in den Bankpool verkaufen, er tauscht
+zuerst sein 30% Direktorpapier mit Spieler B und erhält dafür 3x10%, jetzt legt er 2x10% in den Bank-
+pool und erhält das entsprechende Geld von der Bank ausbezahlt. Eine weitere Aktie kann Spieler A
+im Moment nicht verkaufen, weil sich bereits 5 Anteile im Bankpool befinden! Achtung, von Gesell-
+schaften mit Akteinrückkauf dürfen sich auch maximal 5 Anteile (25%) im Bankpool befinden.
+
+- Bei einem Direktorwechsel übergibt der alte Direktor seine Direktor-Aktie an den neuen Direktor und
+erhält dafür gleich viele prozentuale Anteile dieser Gesellschaft zurück.
+
+- Der neue Direktor erhält den Besitzbogen mit allen Loks, Bahnhofsmarkern, zurückgekauften Aktien,
+Schuldschein und dem gesamten Betriebskapital, über das die Gesellschaft verfügt.
+
+6. Betriebsrunden (Operationsrunden = OR) .
+« _ Während einer Betriebsrunde handeln nicht die Spieler sondern die Aktiengesellschaften bzw. deren Direk-
+toren.
+
+* _ Reihenfolge innerhalb einer Betriebsrunde :
+- Alle Aktiengesellschaften, die in Betrieb sind (siehe auch XII. Inbetriebnahme einer Aktiengesell-
+schaft) agieren in der Reihenfolge ihrer Kurswerte, der höchste Kurs beginnt.
+>. Befinden sich dabei mehrere Kursmarker auf dem gleichen Feld, beginnt die Gesellschaft deren Mar-
+ker oben liegt.
+
+
+===== 20251229_084611.jpg =====
+Bei gleichen Kurswerten auf unterschiedlichen Feldern der Kurswerttabelle, kommt die Gesellschaft
+zuerst an die Reihe, deren Marker weiter rechts liegt.
+
+© Ablauf des Spielzugs einer Gesellschaft (Betriebsrunde)
+
+- Der Spielzug einer Gesellschaft besteht aus folgenden Aktivitäten, die in genau dieser Reihenfolge
+durchgeführt werden:
+1. Gleisteile bauen
+
+- legen eines oder zwei gelber Gleisplättchen oder
+
+- austauschen eines bereits liegenden Gleisplättchen oder
+
+- aufrüsten eines vorgedruckten Hexfelds
+
+Kauf (legen) eines Bahnhofmarkers
+
+Betrieb der in Besitz befindlichen Loks
+
+-  _Bonusmarker aktivieren (siehe auch V. Bonusrouten)
+
+-  Einfahrergebnis berechnen
+
+- auszahlen oder einsparen
+
+Aktienkursveränderung
+
+Loks kaufen
+
+Aktienrückkauf (ab dem Kauf der ersten 3/3E Lok)
+
+. Schuldschein zurückzahlen (freiwillig)
+
+Die Betriebsrunde ist beendet, wenn alle Gesellschaften, die in Betrieb sind, einmal an der Reihe wa-
+
+ren. Es folgt eine weitere Betriebsrunde oder eine Aktienrunde.
+
+on
+
+non»
+
+7. Streckenbau
+® Legen von Gleisplättchen
+
+e Entsprechend dem über dem Spielplan liegenden Sechseckraster (Hexfelder) können gelbe sechse-
+ckige Plättchen gelegt werden, diese stellen Gleise dar. Graue und rote Felder gelten als bereits be-
+stehende Gleise und können nicht bebaut werden.
+
+® Jede Gesellschaft kann während ihrer Betriebsrunde zunächst nur ein gelbes Teil legen.
+
+° Mit dem Kauf der ersten 3/3E Lok dürfen auch zwei gelbe Teile gelegt werden.
+
+e Anfangs gibt es nur gelbe Gleisplättchen, die auf den Feldern des Spielplans platziert werden. Art und
+Lage des Plättchens müssen eine Verlängerung eines bereits existierenden und von der Gesellschaft
+befahrbaren Gleises darstellen. Das neue Gleis muss von einem Bahnhofsmarker dieser Gesellschaft
+ausgehen und darf nicht durch Marker anderer Gesellschaften blockiert sein.
+
+e _Inihrem ersten Spielzug legt eine Gesellschaft ein Plättchen auf ihren Heimatbahnhof, außer sie star-
+tet von einem der bereits vorgedruckten Felder oder das entsprechende Bahnhofsplättchen wurde be-
+reits anderweitig gelegt.
+
+e Im offenen Gelände dürfen nur Plättchen ohne Bahnhöfe gelegt werden.
+
+e _Aufeine Kleinstadt (kleiner schwarzer Punkt) wird ein Bahnhof mit einem großen schwarzen Querbal-
+ken gelegt.
+
+e _Aufeine Stadt (weißer Kreis) wird ein großer Bahnhof (Kreis) gelegt.
+
+e Auf .die speziell gekennzeichneten Städte ( V, P,L, M, NY, Mtl, NO, Chi, SLC ) wird ein Bahnhofsplätt-
+chen mit entsprechender Kennzeichnung gelegt.
+
+° Kein Plättchen darf so gelegt werden, dass ein oder mehrere Gleise am Spielfeldrand, in den grauen
+Bereich im Nordosten oder in den dicken schwarzen Balken, nördlich von Chicago, enden, außer in die
+Richtungspfeile für die roten Fernverbindungen oder in vorgedruckte (graue) Gleisteile.
+
+e Ein Gleisplättchen darf so weitergebaut werden, dass es nicht an Gleise auf einem benachbarten Plätt-
+chen anschließt.
+
+e Das erstmalige bauen auf Feldern mit Bergen, Flüssen und Küsten verursacht Kosten, die bei der aller
+ersten Bebauung des jeweiligen Feldes anfallen. Die Preise sind jeweils aufgedruckt (Küsten 40$,
+Flüsse 40$, Berge 80$). Die Zahlung an die Bank erfolgt aus dem Betriebskapital der bauenden Ge-
+sellschaft vor dem Legen des Plättchens.
+
+®e Sind auf dem Spielplan dünne Linien eingezeichnet (z.B. auf der Strecke von UP- CPR) so muss das
+zuerst dort gebaute Gleisteil zwingend exakt in dieser Ausrichtung gelegt werden. Diese dünnen Linien
+entsprechen einer vorgegeben Planung und können nicht befahren werden, jedoch können (z.B. bei
+Toronto) dort Gleise enden (es darf aber nicht jenseits der dünnen Linie weitergebaut werden).
+
+e Austausch von Gleisplättchen
+«e Statt ein oder, ab der grünen Phase, zwei gelbe Plättchen zu legen, kann eine Gesellschaft ein bereits
+liegendes oder vorgedrucktes Plättchen austauschen bzw. aufrüsten.
+- . Gelbe Plättchen werden durch grüne Plättchen ersetzt.
+- Grüne Plättchen werden durch braune Plättchen ersetzt.
+- Braune Plättchen werden durch graue Plättchen ersetzt.
+Grüne Plättchen stehen mit dem Kauf der ersten 3/3E Lok zur Verfügung.
+Braune Plättchen stehen mit dem Kauf der ersten 5/5E Lok zur Verfügung.
+Graue Plättchen stehen mit dem Kauf der ersten 7/7E Lok zur Verfügung.
+Eine Gesellschaft darf nur Gleisplättchen austauschen, die sie nach dem Austausch auch befahren
+kann (mit einer Lok mit unendlicher Reichweite).
+
+
+===== 20251229_084632.jpg =====
+. Eger Gleisverläufe dürfen bei einem Austausch nicht unterbrochen werden oder verloren ge-
+
+en.
+
+e _ Plättchen ohne Städte dürfen nach dem Austausch keine Städte enthalten. Plättchen mit Städten müs-
+sen nach dem Austausch wieder entsprechende Städte enthalten. Kleinstädte, normale Städte, Son-
+derstädte und normale Gleisteile dürfen untereinander nie vertauscht werden.
+
+e Durch den Austausch von Städten kann zusätzlicher Platz für einen Bahnhofsmarker entstehen. So-
+fern auf einem Plättchen mindestens ein freier Platz für einen Bahnhof ist, können beliebige Gesell-
+schaften Strecken durch diesen Bahnhof führen und jenseits regelgemäß weiterbauen.
+
+e _ Ausgetauschte Plättchen stehen wieder zur Verfügung.
+
+e _ Auf vorgedruckte gelbe Teile können grüne Plättchen gelegt werden. Dies gilt als Austausch.
+
+e _Auf.das vorgedruckte Teil in Omaha muss zuerst eine große gelbe Stadt gebaut werden bevor es wei-
+ter aufgerüstet werden kann.
+
+8. Bahnhöfe errichten
+
+oe _ Jede Gesellschaft startet auf ihrem Heimatbahnhof. Dort wird, sobald die Gesellschaft das erste mal agiert,
+der erste (kostenlose) Bahnhofsmarker platziert. Die Aktiengesellschaft darf in dieser und jeder weiteren
+keit 4 weiteren Bahnhof errichten (solange vorhanden und die Gesellschaft über genügend Geld ver-
+ügt).
+
+e _ Auf einem Hexfeld darf von einer Gesellschaft nur ein Bahnhofsmarker gelegt werden.
+
+e Bahnhöfe dienen folgenden Zwecken:
+
+- An jeder von einer Gesellschaft befahrenen Strecke muss sich irgendwo einer ihrer Bahnhofsmarker
+befinden. Eine E-Lok muss an mindestens 1 eigenen Bahnhof anhalten.
+
+- Sollte eine Stadt vollkommen von fremden Bahnhofsmarkern besetzt sein, so kann keine außer diesen
+Gesellschaften hindurch fahren.
+
+-  Anjeder Strecke die eine Gesellschaft bauen will muss sich irgendwo einer ihrer Bahnhofsmarker be-
+finden.
+
+Heimatbahnhöfe können/müssen umsonst errichtet werden.
+
+Der erste weitere Bahnhof kostet 40$, die weiteren dann 80$ bzw. 120$.
+
+In jeder Runde kann nur ein Bahnhofsmarker (zusätzlich zum Heimatbahnhof) gelegt werden.
+
+Ein Bahnhof darf nur errichtet werden, wenn eine Verbindung beliebiger Länge zu einem Bahnhof dersel-
+
+ben Gesellschaft besteht. Ein Fahrtrichtungswechsel ist hierbei nicht erlaubt.
+
+« _Ineiner Stadt, in der eine noch nicht in Betrieb befindliche Gesellschaft ihren Heimatbahnhof hat, darf ein
+fremder Bahnhof nur errichtet werden, wenn noch mindestens ein freier Platz für den Bahnhofsmarker der
+noch nicht in Betrieb befindlichen Gesellschaft frei bleibt.
+
+9. Lokomotiven
+
+« Allgemeines
+e Gesellschaften können im Spiel 2 Arten von Loks kaufen und besitzen.'Beim Kauf entscheidet der
+Direktor welcher Art die Lok für die gesamte Partie angehören soll. Die Lokkärtchen sind doppel-
+seitig bedruckt und je nachdem wie es auf dem Gesellschaftstableau abgelegt wird bestimmt dies
+den Kaufpreis und die spätere Funktion der Lok.
+Lokomotiven können maximal soviele Bahnhöfe anfahren wie es die aufgedruckte Zahl vorgibt.
+
+e „normale“ Loks
+halten zwingend an jedem Bahnhof, egal ob groß oder klein.
+e E-Loks
+
+dürfen beliebige Bahnhöfe auf der Strecke durchfahren, diese bringen dann kein Einkommen, zäh-
+len aber auch nicht gegen die Reichweite der Lok (aufgedruckte Zahl).
+
+e Betrieb der Loks
+e Allgemeines
+e _ Eine Gesellschaft kann jede ihrer Loks einmal je Runde (OR) eine Strecke befahren lassen. Da
+der Kauf von Loks nach dem Betrieb der Loks stattfindet, kann eine Lok nie bereits in dem Spiel-
+zug benutzt werden in dem sie gekauft wird.
+e Eine Strecke besteht aus mindestens zwei verschiedenen Bahnhöfen, die durch Gleise miteinan-
+der verbunden sind.
+e _ Jede befahrene Strecke muss irgendwo einen Bahnhofsmarker der gerade agierenden Gesell-
+schaft aufweisen.
+e _Aufder Fahrt kann man kleine und große Bahnhöfe anschließen, die Anzahl der Bahnhöfe darf al-
+lerdings die Reichweite der Loks (aufgedruckte Zahl) nicht überschreiten.
+e _ Mit Ausnahme der E-Loks, die beliebige Bahnhöfe auslassen können, dürfen keine auf der Stre-
+cke liegenden Bahnhöfe/Städte ausgelassen werden.
+* _ Eine Strecke darf die gleiche Stadt nicht mehrfach beinhalten, außer sie besitzt ein getrenntes
+Streckennetz (wie z.B. NY in gelb und grün).
+° _ Eine Strecke kann ihren Anfangs- oder Endpunkt in einem Bahnhof haben, der komplett mit Bahn-
+hofsmarkern andere Gesellschaften belegt ist. Sie kann aber nicht über diesen blockierten Bahn-
+hof hinaus geführt werden.
+
+
+===== 20251229_084654.jpg =====
+. NIS eIanN der nicht völlig von fremden Bahnhofsmarkern besetzt ist, kann durchfahren
+
+° Keine Strecke darf das gleiche Stück Gleis (und sei es noch so klein) mehrfach beinhalten. Ge-
+trennte Gleise auf demselben Plättchen dürfen jedoch bei derselben Fahrt benutzt werden,
+
+. Eine Strecke, die in einen Bahnhof hinein führt, kann diesen auf einer beliebigen anderen Strecke
+wieder verlassen.
+
+® Besitzt eine Gesellschaft mehr als eine Lok, muss jede auf einer vollkommen separater Strecke
+fahren. Auf Bahnhöfen können die Strecken einander treffen oder überkreuzen, sofern jeweils ge-
+trennte Gleise benutzt werden. Abzweigungen, z.B. auf grünen Plättchen, dürfen deshalb je Spiel-
+zug nur von jeweils einer Lok benutzt werden, da auf ihnen zwei Gleise zu einem verschmelzen.
+
+Einfahrergebnis berechnen
+® Das Einfahrergebnis jeder Gesellschaft wird von der Bank ausgezahlt.
+e Das Einfahrergebnis einer Gesellschaft ist die Summe der Ergebnisse aller Loks zuzüglich aller
+eventuell in der Route enthaltenen Boni,
+D Das Ergebnis einer Lok ist die Summe der Werte aller angefahrenen Bahnhöfe und Haltepunkte.
+Die roten Femverbindungen haben unterschiedliche Werte. Der erste angegebene Wert gilt wäh-
+rend der gelben und grünen Phase, der zweite Wert gilt für die braune und graue Phase.
+° _Fernverbindungen sind zwingend Endstation.
+° Alleine der Direktor entscheidet, ob das Einfahrergebnis bar an die Aktionäre ausbezahlt wird oder
+ob es komplett als Betriebskapital eingespart wird.
+e _ Befinden sich Aktien in Gesellschaftsbesitz, wird der zurückgekaufte Aktienanteil genauso behan-
+delt, als ob sich die Anteile in Spielerhand befinden würden.
+° Wenn Aktiengesellschaften Dividende ausbezahlen, erhält jeder Spieler den prozentualen Anteil
+vom Einfahrergebnis, den er in Aktienanteilen besitzt. Bei 5% Stückelungen wird die Ausschüttung
+je Anteil zu Gunsten des Spielers aufgerundet. Bei einer Ausschüttung von 150$ erhält jeder 5%
+Anteil 8$ ausbezahlt, die Gesellschaft erhält für ihren 50% Anteil 70$ ins Betriebskapital.
+e Anteile, die noch nicht verkauft wurden oder sich im Bankpool befinden, zahlen ihre Dividende an
+die Bank (da die Dividende sowieso von der Bank ausbezahlt wird, verbleibt das Geld für diese
+Aktien einfach in der Bank).
+
+Aktienkursveränderungen in den Betriebsrunden
+
+e _Hateine Gesellschaft Dividende ausbezahlt, so steigt der Kurs. Dazu wird der Kursmarker auf der
+Aktienkurstabelle um ein Feld nach rechts gerückt. Steht der Kurs seitlich an, so wird er um ein
+Feld nach oben gerückt.
+
+e _Hateine Gesellschaft eingespart, fällt der Kurs. Dazu wird der Kursmarker um ein Feld nach links
+gerückt. Steht der Kursmarker schon seitlich an, so wird er um ein Feld nach unten gerückt.
+
+e Wenn ein Marker bei einer Kursveränderung in ein besetztes Feld gerückt werden muss, wird der
+gerade bewegte Marker immer unter die bereits dort liegenden Marker geschoben.
+
+°e Sinnvoll ist es, die Kursmarker von Gesellschaften, die in der Betriebsrunde schon agiert haben
+umzudrehen, damit man weiß, welche Gesellschaften schon an der Reihe waren und welche
+nicht. Bei diesem Verfahren muss ein Marker, der auf ein bereits besetztes Feld kommt obenauf
+gelegt werden. Wenn alle Gesellschaften an der Reihe waren, werden alle Kursmarker wieder um-
+
+gedreht.
+
+© KaufvonLoks
+
+Allgemeines
+
+Loks werden am Ende des Spielzugs jeder Gesellschaft gekauft (danach folgt nur noch, falls der Direk-
+
+tor dies möchte, ein Aktienrückkauf).
+
+Neue Loks werden von der Bank gekauft. Der Kaufpreis ist auf dem Lokkärtchen aufgedruckt.
+
+‚Jedes Lokkärtchen ist in 2 Ausführungen kaufbar, als normale Lok oder als E-Lok (Rückseite). i
+
+Es können auch Loks von anderen Gesellschaften gekauft werden die den gleichen Spieler als Direk-
+
+tor haben. Der Preis ist frei, muss aber öffentlich bekannt gegeben werden.
+
+Ein Lokhandel zwischen Gesellschaften mit verschiedenen Direktoren ist nicht erlaubt. ;
+
+Der Handel mit Loks kann immer nur stattfinden, wenn die kaufende Gesellschaft in der Betriebsrunde
+
+agiert.
+
+Es können nacheinander mehrere Loks gekauft werden. h : :
+
+Jede Gesellschaft, die sich in Betrieb befindet und eine Strecke besitzt, muss am Ende ihrer Betriebs-
+
+runde eine Lok besitzen.
+
+Die neuen Loks müssen in aufsteigender Reihenfolge gekauft werden. i :
+
+Von der aktuellen Phase ist abhängig wie viele Loks eine Gesellschaft besitzen darf (siehe X. Auswir-
+den Kauf neuer Loks » l.oklimit). i
+
+Bun, ER hes die bereits ihr Maximum an Loks besitzt, darf auch dann keine neue Lok kaufen,
+
+wenn durch diesen Kauf eigene Loks verschrottet werden und die Gesellschaft dadurch wieder in die
+
+bten Grenzen gelangen würde. ' .
+ee die aufgrund eines Phasenwechsels überzählig sind, müssen ersatzlos abgegeben werden und
+
+ehen aus dem Spiel.
+Yes können nie an die Bank zurück verkauft werden.
+
+
+===== 20251229_084713.jpg =====
+Auswirkungen durch den Kauf neuer Loks
+
+Loks können nie freiwillig abgegeben bzw. verschrottet werden.
+Die Gesellschaft zahlt den vollen Preis aus dem Betriebskapital.
+
+Sollte eine Gesellschaft nicht genügend Betriebskapital besitzen und eine Lok kaufen müssen
+(= Notfinanzierung):
+
+So muss der Direktor den Fehlbetrag aus seinem Privatvermögen ausgleichen.
+
+Bei einer Notfinanzierung muss eine aktuell verfügbare „normale“ Lok aus der Bank gekauft wer-
+den. Es darf auf diesem Weg keine E-Lok gekauft werden!
+
+Der Direktor darf mit seinem privaten Geld keine weitere Lok für die Gesellschaft kaufen oder sie
+sonst in irgendeiner Art unterstützen. Das heißt, dass die Gesellschaft beim Kauf einer vom Direk-
+tor mitfinanzierten Lok keinen einzigen Dollar übrigbehalten darf.
+
+Reicht das Privatgeld des Direktors nicht aus, um den Fehlbetrag zu finanzieren, so geht der Kurs
+der Gesellschaft je angefangener fehlender 1008 in der Aktienkurstabelle um 1 Feld nach links.
+Beispiel: Lok kostet 650$, Spieler besitzt 400$, Kurs geht um 3 Felder nach links.
+
+Die fehlenden 250$ müssen nicht bezahlt werden (auch später nicht)!
+
+Der Direktor darf und muss keine Aktien verkaufen.
+
+Zu Beginn der ersten Betriebsrunde (gelbe Phase)
+- 1 gelbes Teil bauen
+
+-  Loklimit 4
+
+-  Niedriger Wert der (roten) Fernverbindungen
+
+Mit dem Kauf der ersten 3/3E Lok (grüne Phase)
+- Grüne Teile verfügbar
+
+- 2 Gelbe Teile bauen oder 1 Teil aufrüsten
+
+-  Aktienrückkauf möglich
+
+Mit dem Kauf der ersten 4/4E Lok
+-  2/2E Loks werden verschrottet
+-  Loklimit je Gesellschaft 3
+
+Mit dem Kauf der ersten 5/5E Lok (braune Phase)
+- Braune Teile verfügbar
+
+-  Loklimit je Gesellschaft 2
+
+_ Hoher Wert der (roten) Fernverbindungen
+
+Mit dem Kauf der ersten 6/6E Lok
+-  3/3E Loks werden verschrottet
+
+Mit dem Kauf der ersten 7/7E Lok (graue Phase)
+- Graue Teile verfügbar
+
+Mit dem Kauf der ersten 8er Lok
+_ AJ/4E Loks werden verschrottet
+
+
+===== 20251229_084727.jpg =====
+10. Aktienrückkauf
+Allgemeines
+
+- Diese Aktion ist die einzige Möglichkeit, um Geld in die Gesellschaft zu bekommen ohne dem Kurs
+(durch einsparen) zu schaden, jedoch schlecht im Hinblick auf das Papierlimit der Spieler
+Die Gesellschaft kauft 50% eigene Aktien zum aktuellen Kurs zurück,
+
+Sie kauft von jedem Anteil genau die Hälfte.
+
+- Zu diesem Zweck darf die Gesellschaft einen Schuldschein aufnehmen, der spätestens am Ende des
+Spiels zurückzuzahlen ist.
+
+- Der maximal mögliche Schuldschein ist die für den Aktienrückkauf benötigte Summe, aufgerundet auf
+volle 100$. Bereits vorhandenes Betriebskapital kann, muss hierfür aber nicht verwendet werden.
+
+- Solange eine Gesellschaft mit einem Schuldschein belastet ist darf der Direktor keine Aktien
+dieser Gesellschaft verkaufen!
+
+Abwicklung
+
+Der Besitzer einer 10% Aktie erhält eine 5% Aktie sowie den Wert der restlichen 5% in Bar von der Ge-
+
+sellschaft ausbezahlt. Genauso wird mit Bank- und Bankpool-Aktien verfahren, hier erhält die Bank das
+
+entsprechende Geld von der Gesellschaft.
+
+Der Besitzer der 30% Direktor-Aktie erhält eine 10% Direktor-Aktie und eine 5% Aktie sowie den Wert
+
+der restlichen 15% in Bar von der Gesellschaft ausbezahlt.
+
+- Der Besitzer der 20% Direktor-Aktie erhält eine 10% Direktor-Aktie sowie den Wert der restlichen 10%
+in Bar von der Gesellschaft ausbezahlt.
+
+- Man kann maximal den für den Aktienrückkauf benötigten Kredit (Auszahlung) aufnehmen, unabhän-
+gig davon wie viel Geld sich in der Gesellschaft befindet.
+
+- Ist die genaue Summe nicht erhältlich, kann der nächsthöhere Betrag in Anspruch genommen werden.
+
+- Die Kredite sind unbegrenzt erhältlich und nicht durch das beiliegende Material beschränkt.
+
+- Eventuell übrigbleibendes Geld geht in das Betriebskapital der Gesellschaft über.
+
+- Der entsprechende Schuldschein wird auf das Gesellschaftsblatt gelegt.
+
+- Hat die Gesellschaft am Ende des Spiels zu wenig Geld, um den Schuldschein zu bezahlen, so haftet
+der Direktor mit seinem Privatvermögen (erst Geld, dann Aktien).
+
+- Die Gesellschaft besitzt nun 50% der Aktien und erhält dafür ab sofort, falls die Gesellschaft ausschüt-
+tet, die Dividende ins Betriebskapital ausbezahlt.
+
+- Die entsprechende 50 % Aktie wird auf das Gesellschaftsblatt gelegt.
+
+- Die alten Aktien (30%, 20%, 10%) werden für das weitere Spiel nicht mehr benötigt.
+
+- _ Fürden Direktor reduziert sich das Aktienlimit um 1 Platz, um dies anzuzeigen nimmt er sich eins der
+Papiere „Aktienrückkauf‘ mit 0 Dividende. Dieses Papier verbleibt bei diesem Spieler auch für den Fall
+dass sich der Direktor ändert.
+
+Beispiel
+Gesellschaft XY entschließt sich in einer Betriebsrunde einen Aktienrückkauf durchzuführen. Der Kurs der
+Gesellschaft ist 110$. Die Aktien sind wie folgt verteilt:
+
+- Spieler A 30% Direktor + 10% (2 Papiere = 40%)
+- Spieler B 10% + 10% (2 Papiere = 20%)
+- Spieler C 10% (1 Papier = 10%)
+- Bank 10% (1 Papier = 10%)
+-  Bankpool 10% + 10% (2 Papiere = 20%)
+
+- Die Gesellschaft benötigt 550$ für den Aktienrückkauf. i i
+
+- Zu diesem Zweck darf sie nun einen Kredit in Höhe von bis zu 600$ aufnehmen. Sind bereits alle bei-
+liegenden 600$ Schuldscheine vergeben, so nimmt sich die Gesellschaft z.B. den 500$ und den 100$
+Schuldschein. Ä
+
+- Die für den Aktienrückkauf nicht benötigten 50$ gehen in das Betriebskapital der Gesellschaft.
+
+- Die Gesellschaft legt nun den Schuldschein über 600$ (den sie spätestens am Spielende zurückzah-
+len muss) und die 50% Aktie (für die sie ab sofort Dividende erhält) auf ihr Gesellschaftsblatt.
+
+- Den Schuldschein kann die Gesellschaft in ihrem Zug in einer OR zurückbezahlen. Ab sofort kann der
+Direktor in den folgenden Aktienrunden wieder Aktien dieser Gesellschaft verkaufen.
+
+Nach dem Aktienrückkauf sind die Aktien wie folgt verteilt:
+
+i 10% Direktor + 5% +5% (2 Papiere= 20%) + 220$
+- er 5% + 5% (1 Papiere = 10%) + 110%
+- Spieler C 5% (0,5 Papier = 5%) + 55$ ER
+-„ : Bank 5% (0,5 Papier = 5%) + 55$ (in die Bank)
+-  Bankpool 5% + 5% (1 Papiere = 10%) + 110% (in die Bank)
+- Gesellschaft 50% (1 Papier =50%) + 600% Schuldschein
+
++ 50$ Betriebskapital
+i ] ] ierlimii ] te 5% Papier einen
+*5% re belegen einen halben Platz im Papierlimit, das heißt dass das erste 5%
+en act ein weiteres 5% Papier erwerben kann ohne das Papierlimit zu belasten.
+
+
+===== 20251229_084753.jpg =====
+Allgemeines
+
+Reihenfolge
+
+Aktienkursveränderungen am Ende einer Aktienrunde
+
+Allgemeines
+
+Kauf von Aktien
+
+11. Aktienrunden
+
+Während der Aktienrunde handeln die Spieler.
+
+Sie können Aktien verkaufen und/oder kaufen (nur in dieser Reihenfolge) oder passen.
+
+Jeder Aktienhandel findet grundsätzlich zwischen einem Spieler und der Bank statt.
+
+Neue Aktien sind von der Bank zum festgelegten Ausgabepreis erhältlich.
+
+Alte Aktien aus dem Bankpool sind zum aktuellen Kurs (Kursmarker auf der Aktienkurstabelle) erhält-
+lich.
+
+Der Kursmarker auf der Aktienkurstabelle zeigt immer den Wert eines 10% Anteils.
+
+Nach einer Aktienrunde folgen immer 2 Betriebsrunden.
+
+Der Direktor einer Gesellschaft mit einem Schuldschein darf keine Aktien dieser Gesellschaft
+verkaufen!
+
+Startspieler in der Aktienrunde ist derjenige, der gerade im Besitz des Startspieler-Kärtchens ist.
+Hat ein Spieler seinen Zug beendet, ist der links von ihm sitzende Spieler an der Reihe.
+
+Wenn alle Spieler reihum einmal in Folge nicht agiert haben, endet die Aktienrunde.
+
+Der Spieler links vom zuletzt agierenden Spieler bekommt das Startspieler-Kärtchen. Er darf in der
+nächsten Aktienrunde als Erster agieren.
+
+Passiert in einer Aktienrunde überhaupt nichts, bleibt das Startspieler-Kärtchen beim gegenwärtigen
+Besitzer.
+
+Befinden sich am Ende einer Aktienrunde alle Aktien einer Gesellschaft in Spieler- und/oder Gesell-
+schaftsbesitz (nur durch Aktienrückkauf möglich), dann erhöht sich der Kurs dieser Aktiengesellschaft.
+Dazu wird der Kursmarker auf der Aktienkurstabelle um eine Zeile nach oben gerückt. Ist das Feld
+schon von anderen Markern belegt, wird der neue Marker unter diese geschoben.
+
+Sollte der obere Rand, der Kurstabelle, bereits erreicht sein, bleibt der Kurs unverändert.
+
+12. Der Spielzug eines Spielers in der Aktienrunde
+
+Während seines Spielzugs kann ein Spieler beliebig viele Aktien verkaufen und/oder eine Aktie kaufen.
+Eine oder beide Aktionen können nur in dieser Reihenfolge durchgeführt werden.
+
+Will ein Spieler weder Aktien kaufen noch verkaufen, so passt er.
+
+Im Verlauf einer Aktienrunde kann ein Spieler durchaus mehrere Spielzüge zum verkaufen/kaufen/pas-
+sen haben.
+
+Die Aktienrunde endet wenn alle Spieler nacheinander reihum gepasst haben.
+
+Solange noch Privatpapiere zum Kauf ausliegen (nur zu Beginn einer Partie möglich), kann man nur
+diese kaufen.
+
+Sind alle Privatpapiere gekauft worden, stehen nacheinander Aktien aus 3 Gruppen zum Kauf zur
+Verfügung, und zwar nach folgenden Kriterien:
+
+« Gruppe 1 kommt ins Spiel sobald alle Privatpapiere verkauft wurden.
+= Gruppe 2 kommt ins Spiel sobald alle Papiere aus Gruppe 1 verkauft wurden.
+=» Gruppe 3 kommt ins Spiel sobald alle Gesellschaften aus Gruppe 2 eröffnet wurden.
+
+Die erste erhältliche Aktie ist immer eine Direktoraktie.
+Der Spieler der die Direktoraktie kauft, kann den Ausgabepreis der Aktien dieser Gesellschaft festle-
+gen. Folgende Kurse stehen zur Auswahl:
+
+” 70 inder sechsten Reihe der Aktienkurstafel
+" 75 inder fünften Reihe der Aktienkurstafel
+= 80 inder vierten Reihe der Aktienkurstafel
+= 85 inder dritten Reihe der Aktienkurstafel
+” 92 inder zweiten Reihe der Aktienkurstafel
+» 100 inder ersten Reihe der Aktienkurstafel
+
+Ein Spieler kann ein neues Papier von der Bank zum Ausgabekurs kaufen.
+
+Ein Spieler kann ein altes Papier aus dem Bankpool zum aktuellen Kurs kaufen.
+
+Der Kursmarker auf der Aktienkurstabelle zeigt immer den Wert eines 10% Anteils.
+
+Der Preis für 5% Aktien wird immer aufgerundet, sowohl beim Kauf als auch beim Verkauf. (bei 2x 5%
+Aktien entfällt die Rundung!)
+
+Aktien einer Gesellschaft, die man selbst bereits in der gleichen Aktienrunde verkauft hat, dürfen in
+dieser Aktienrunde von diesem Spieler nicht mehr gekauft werden. Erst in der nächsten Aktienrunde
+bietet sich für diesen Spieler wieder die Gelegenheit, Aktien dieser Gesellschaft zu kaufen.
+
+
+===== 20251229_084821.jpg =====
+- Die Tatsache, dass ein Spieler verkauft oder k iert i i
+€ he, auft garantiert ihm, dass er zumind. i i
+Möglichkeit zum Verkaufen oder Kaufen von Aktien bekommt. rate:
+
+- Se Bi einer Aktiengesellschaft mindestens 60% erstmalig gekauft worden, geht die Gesellschaft in
+
+Monopolgebühren
+
+Besitzt ein Spieler bereits 60% einer Gesellschaft muss er für jedes weitere Papier das er von dieser
+Gesellschaft erwirbt, zusätzlich zum normalen Kaufpreis, 20% Monopolgebühren (aufgerundet) an
+die Bank bezahlen (beim Kauf von Anteilen einer Gesellschaft mit Aktienrückkauf sind nie Monopolge-
+bühren zu zahlen da sich insgesamt nur noch 50% in Spielerhand befinden).
+
+Aktienlimit/Papierlimit
+- Kein Spieler darf mehr Aktien und Privatpapiere besitzen, als es das Papierlimit erlaubt.
+
+- Spieler 3 4 5 6 7
+Papierlimit 27 22 18 15 13
+
+Ein Spieler kann bis zu 100% einer Gesellschaft besitzen (Monopolgebühren siehe oben)
+Sollte ein Spieler durch den Verlust der Direktoraktie oder durch einen Aktienrückkauf das Papierlimit
+
+verein haben, so muss er, sobald er in der Aktienrunde an der Reihe ist, entsprechend Aktien
+verkaufen.
+
+Inbetriebnahme einer Aktiengesellschaft
+
+- Sobald die Direktoraktie gekauft wird, legt der Käufer den Ausgabekurs der Gesellschaft fest (mit den
+Privatpapieren vergebene Aktien sind nun handelbar). Der entsprechende Marker wird auf das Feld
+
+Ausgabekurse (auf der Aktienkurstafel) gelegt.
+
+Sobald erstmalig 60% einer Gesellschaft von der Bank gekauft wurden, geht diese in Betrieb. Der Di-
+
+rektor erhält den entsprechenden Besitzbogen, den Ausgabekurs x 10 als Betriebskapital und alle
+
+Marker der Gesellschaft.
+
+- Ein weiterer Marker wird auf eine der entsprechend markierten Startpositionen auf der Aktienkurstafel
+gelegt. Ist das Feld schon von anderen Markern belegt, wird der neue Marker unter diese geschoben.
+
+- Ein Bahnhofsmarker wird auf den Heimatbahnhof der Gesellschaft gelegt. Dies ist die erste Aktion ei-
+ner neu eröffneten Gesellschaft in ihrer ersten Betriebsrunde.
+
+- _ Das Betriebskapital wird auf das Besitzblatt gelegt (Betriebskapital = Ausgabekurs x 10).
+
+Verkauf von Aktien
+
+- Nur Aktien können verkauft werden.
+
+- Der Direktor einer Gesellschaft darf keine Aktien dieser Gesellschaft verkaufen solange sie Schulden
+hat (Schulden sind nur durch einen Aktienrückkauf möglich).
+
+- Der Direktor einer Gesellschaft darf keine Aktien dieser Gesellschaft verkaufen wenn sie keine Lok be-
+sitzt.
+
+-  Privatbahnen sind unverkäuflich und verbleiben beim Spieler bis sie geschlossen werden.
+
+- Eine vom Spieler verkaufte Aktie kommt in den Bankpool und kann von anderen Spielern wieder ge-
+kauft werden.
+
+- Der Verkäufer erhält für alle Aktien, die er von Gesellschaften verkauft, die bereits agiert haben, den
+Kurs, der vor dem Verkauf gültig war von der Bank ausbezahlt.
+
+- Der Verkäufer erhält für alle Aktien, die er von Gesellschaften verkauft, die noch nicht in einer Be-
+triebsrunde agiert haben, den Kurs, der nach dem Verkauf gültig ist von der Bank ausbezahlt.
+
+- Während seines Spielzugs in einer Aktienrunde kann ein Spieler eine beliebige Anzahl Aktien verkau-
+fen, mit folgenden Ausnahmen:
+= Die 1. Aktienrunde des Spiels läuft.
+=» Es befinden sich bereits 5 Anteile einer Gesellschaft im Bankpool (50% bzw. 25%).
+= Von einer Gesellschaft ist die Direktor-Aktie noch nicht gekauft worden und somit noch kein Kurs
+
+vorhanden.
+
+= Eine Direktor-Aktie soll an den Bankpool verkauft werden (siehe hierzu V. Direktorwechsel).
+
+Aktienkursveränderung durch Verkauf
+
+- Je Verkaufsaktion von beliebig vielen Aktien einer Gesellschaft wird der Kursmarker um 1 Zeile nach
+unten gerückt. Beim Verkauf einer einzelnen 5% Aktie bleibt der Kurs unverändert! Ist das Feld
+schon von anderen Markern belegt, wird der neue Marker unter diese geschoben.
+
+- Diese Aktienkursveränderung wird bei bereits agierenden Gesellschaften nach dem Verkauf vorge-
+nommen. Man bekommt also den Kurs der vor dem Verkauf gültig war.
+
+- Diese Aktienkursveränderung wird bei Gesellschaften die noch nicht agiert haben vor dem Verkauf
+vorgenommen. Man bekommt also den neuen bereits erniedrigten Kurs ausbezahlt.
+
+- Sollten mehrere Spieler oder ein Spieler in mehreren seiner Spielzüge Aktien einer Gesellschaft ver-
+
+kaufen, so wird der Kursmarker jedes mal nach unten bewegt. ;
+
+Sollte der Kursmarker einer Gesellschaft den untersten Rand einer Spalte erreicht haben, so wird er
+
+bei weiteren Verkäufen nicht weiterbewegt.
+
+
+===== 20251229_084839.jpg =====
+13. Spielende
+e Allgemeines
+- Es wird immer die laufende Serie von 2 Betriebsrunden zu Ende gespielt.
+Nach der letzten Betriebsrunde müssen alle Gesellschaften ihre Schuldscheine zurückzahlen. Reicht
+das Betriebskapital der Gesellschaft zum zurückzahlen der Schuldscheine nicht aus, so haftet der Di-
+rektor mit seinem Privatvermögen. Eventuell notwendige Aktienverkäufe verändern die Kurse der Ge-
+sellschaften nicht mehr.
+
+e Zeitpunkt
+e Das Spiel endet wenn eine der folgenden Bedingungen erfüllt ist:
+- Es befindet sich kein Geld mehr in der Bank.
+- Der Kursmarker einer Gesellschaft hat den markierten Bereich auf der Kurstabelle erreicht (Kurs >330)
+(die Bedingungen sind auch dann erfüllt, wenn zu einem späterer Zeitpunkt, (z.B. durch den Kauf ei-
+ner Lok) wieder Geld in der Bank sein sollte und auch wenn der Kursmarker den markierten Bereic,h
+durch einsparen, wieder verlassen sollte).
+
+e Abrechnung
+- Alle Spieler zählen nun ihr Geld und ermitteln den Wert ihrer Aktien.
+- Der Spieler mit dem größten Vermögen (Geld und Aktienwert) gewinnt das Spiel.
+Gesellschaftsvermögen in Form von Loks oder Betriebskapital hat für den Spielausgang keine Bedeu-
+tung. Privatpapiere sind wertlos
+
+Gesellschaftsübersicht
+
+Gruppe Direktor Name Bahnhof Heimat Bonus 1 Bonus 2 Bonus 3
+0/40/80/120 100/+30 200/+60 300/+100
+
+1 30% CP 4 Mtl Toronto Thunder Bay V/P/S/L
+
+1 30% NYH 4 NY Chicago New Orleans V/P/S/L
+
+1 30% NY 4 NY V/PISI/L
+
+2 20% CPR 4 Sac Y ® 3
+
+2 20% UP 4 Om h% w =
+
+2 20% ATS 4 Chi New Orleans Santa Fe —
+
+2 20% SP 4 NO El Paso VIPISIL —
+
+3 20% NP 4 Ms Chicago VIPIS/L —
+
+3 20% CN 4 Win Regina VI/IPISI/IL
+
+3 20% TP 4 Dal El Paso VI/PISIL _
+
+3 30% ORN 4 Po — — —_
+
+3 30% WP 4 SF — — _
+
+3 30% GMO 4 Mob —_ — —
+
+Startkapital / Aktienlimit
+
+Spieler 3 4 5 6 7 Bank
+Startkapital 750 600 500 440 400 12.000 $
+Aktienlimit 27 22 18 15 13
+Loks: Anzahl Preis verschrottet durch Kauf der
+
+2/2E 7 100/150 $ 4/4E Lok
+
+3/3E 6 200/300 $ 6/6E Lok
+
+4l4E 5 300/400 $ 8 Lok
+
+5/5E 4 550/700 $
+
+6/6E 3 650/800 $
+
+TITE 2 750/900 $
+
+8 x 900 $
+
+© Helmut Ohley im September 2015
+
+
+===== 20251229_084921.jpg =====
+63-
+Kurstabelle 10 Golden Spike
+85 I 110 I 120 180 I 20 —
+
+0 225 250 | 280 310 340 no
+
+— mögliche Gründungskurse
+
+
+===== 20251229_085017.jpg =====
+Q
+©
+e
+©)
+O
+E
+°
+(ep)
+
+I
+I
+I
+l
+I
+l
+I
+I
+I
+I
+
+
+===== 20251229_085018.jpg =====
+
+===== 20251229_085023.jpg =====
+"Id
+
+| geIsh
+
+UdI+dN
+
+077
+
+pasop SI Zd
+
+‘pajeoy) ueaq aney seıueduoo od
+-gg}, 0) paonpaı SI puapınıd
+
+‘peyeoy sı seiuedwoo sau jo auo
+
+= h
+
+d|
+
+or apuspınıd 01
+
+pasop sı 8d 'payeol SI HAN
+
+HAN %0€
+
+80
+
+|
+
+OAN %0
+
+0€ opuspınıa (QL
+
+pesop SI 94
+anuanaı Jsıy syı sAed JAN
+
+,x
+9d
+
+| —een
+
+posop SIGd
+
+gz eruepina Oyl
+anuanaı say syı sAed 4M
+
+dM %0l
+
+sd
+
+02 apuapınıd 00, |
+
+sısoo Buipjing au JnoyuM |
+an mojjaA jeuonippe ® kei | |
+
+© veror1o
+
+|
+|
+4
+
+|
+|
+
+|
+
+0 2puapına
+ywıj SJeUS ınoA uı aeds @uo spolg
+soıded }
+
+„oeq Anq seseys
+
+| gnespponauampiv |
+
+NN apuapıaıd
+
+ywuy) aueys ınoA ul soeds 3uo SPOT
+
+sıded I
+
+woeq Ang saseys
+
+znespjonaualpdiV |
+
+IE
+|
+
+|
+|
+
+| mu aueys ınoA uı soeds euo SPOIE
+
+|
+\
+
+|
+
+0° apuapınıd
+
+ywı) aeys ınoA u) aoeds euo SPOT
+
+ssıded I
+
+yoeq Ang seleyS
+
+| gneypponauanpV ı
+
+io: apuapınıd
+
+ısıded I
+
+„oeq Ang saleys
+
+‚neypjonuelpiV
+
+soedsusy0o}
+uayo} ®
+
+©
+
+GL epuepınd G L
+zusziyoyuyeg |
+
+(a1noJ e pay2ojq J0U sı)
+
+e ınoyım
+
+td
+
+|
++
+|
+|
+
+0 apuapınıd
+| ywıj sJeys ınoK uı soeds auo SPOT
+ısıded |
+
+yoeq Änq sayeys
+
+jneyy>nıusıpıy
+
+|
+
+\
+|
+\
+
+o apuapınıd
+ywuıj seys ınoA u! aoedg auo sy2olg
+asıded I
+
+yoeq Anq saleySs
+
+| Ineypponausnpiy
+
+| 0L apuepıaıd
+O0}U01OL
+
+08
+
+cd
+
+0 ?Puepınıd
+yuuı) a1eys InoA ul aoeds auo syooIg
+asıded I
+
+yoeq Ang seleys
+
+neyy>nAausıpıy
+
+0 2puapına
+ywı] seys noA u) ®0eds auo SYPOIE
+asıded |
+
+oeq Ang saleys |
+
+neyyonauemay
+
+Gg epuapınıd
+
+07
+
+Id
+
+0 2puapınd
+yuwıj 8Jeys ınoA u] eoeds euo syooIg
+aaıded |
+
+„weg Ang seieys
+
+jneyy>nausıpıVy
+
+0 ruapına |
+
+ywıj aueys ınoA ul soeds suo sYs0Ig
+
+aoıded I
+
+| »oeq Ang seieys
+
+neyyonJuanyy
+
+
+===== 20251229_085033.jpg =====
+Gelb: 80 + 5 Sonderteile = 85
+Grün: 42 +9 Sonderteile = 51
+Braun: 19 + 7 Sonderteile = 26
+
+Grau: 3 +5 Sonderteile = 8
+Gesamt: 170 w S
+x x > > = >,
+
+V/
+
+VDE
+
+
+===== 20251229_085100.jpg =====
+OUIOH
+
+Aueduso9
+sıy] WIOJ
+saseus |j98 OP
+
+Jopsalld
+
+gnos
+
+——n
+
+<- 00,+/00€
+<- 09+/002
+<- 0£+/00, :snuog
+%00, uonezyeyndes |
+%09 um peyeoh |
+Jopalg %KOE |
+, dnosg |
+
+7723] 001+[oor«|.
+HAN EIS EEE
+09+ Kıl:5y | |
+HAN EIS EEE
+0e+ Eıl |
+HAN BIS EEE.
+
+ooz | 002
+di | NO
+00, | 001
+di NO
+
+oa 02
+
+he
+in
+
+en Zr mn
+
+ar
+
+yoeg
+
+Br 4
+
+K7
+
+3.2
+
+===== 20251229_085106.jpg =====
+021
+
+07
+
+awoH
+
+Aauoyy
+
+sulelL
+
+>
+
+<- 001+/00€
+
+<- 09+/002
+<- 0E+/00, :snuog
+%00, uonezijende>
+%09 yıım ps}eoy
+Jopalıq %OE
+
+, dnos9
+
+HAN
+
+021
+
+08
+
+Aauoyy
+
+sulelL
+
+<- 00,+/00€
+
+<- 09+/002
+<- 08+/00, :snuog
+%00L voneziendeo
+%09 UlIM payeoy
+JOPAIA %0E
+
+, dnoıg,
+
+en
+
+===== 20251229_085115.jpg =====
+Auedwos9
+siy) WOA}
+saleus |jas JUOP
+
+Jopalld
+
+Gnoa
+
+021
+
+08
+
+07
+
+awoH
+
+er
+sıy99J yDeu YJUYIS | SINY <- Jueg UOA 407 ojusueuuad
+Sıy9a1 yoeu Nuyas | SINY <- U4O -dN MOOS
+
+any %0L al oz Bunynyossny <- IS - eyewo Oa1S
+AO aye7 NeS <- 0€+ / 0%+
+
+:snuog
+
+%00, uonezijendeo
+
+%09 Unm payeoy
+
+sulelL Jopallg %0T
+z dnols
+
+|
+
+)
+
+JlEUS I9S JUOP
+
+Jopanlı
+
+GnNoOda
+
+R\
+
+Aauoyy
+
+\
+
+s]y9s1 yoeu YUYOS | Siny <- Jueg UOA 407] SJusueuned
+s}yoe4 yoeu YUYOS | SINY <- UHO AN EEANS
+
+av %0L, al goz Bunynyassny <- IIS - eyeulo 19anS
+AO Eye NES <- OE+ / 09+
+
+snuog
+
+%001 uonezyendeo
+
+%09 UNM psyeoy
+
+IPA AOL
+
+z dnog
+
+ud)
+
+suleil
+
+
+===== 20251229_085123.jpg =====
+Aauoyy
+
+sulelL
+
+021 08
+
+0r awoH
+
+\  sıy) wo)
+|saJeys |jos JUOP
+
+Jopalıd
+
+QGNOS
+
+|
+|
+|
+|
+|
+
+NEE ERIR EBEFEBEPEHEENE
+
+<- 09+/002
+<- 0E+/00, :snuog
+%00} uonezijejıdes
+%09 UNM pSJeoy
+JopalIg %0Z
+z dno1s
+
+021 08 )( 0 BB
+
+sulell
+
+JJE ID
+
+IS ][9S
+
+JOoPpalıq
+
+<- 09+/002
+<- 06+/00} :snuog |
+%00, uonezijeudeo |
+%09 UM peJeoy
+JOPalI %0Z
+2 dnoug
+
+
+===== 20251229_085147.jpg =====
+sulelL
+
+Auedıu109
+sıy) WO}
+söeus 1198 JUOP
+
+| 40y9941Q
+
+aANOg
+
+<- 09+/002
+<- 0£+/00, :snuog
+%00, vonezijendeo
+%09 YMm pajeoy
+Jopanıq %0%
+e dnols
+
+dM
+
+l
+
+Ssuleıl
+
+Auedıuo9
+sıyJ WIOA}
+
+%00, uonezieNdes
+%09 UIIM payeoy
+TOP %0E
+
+e dnoıg,
+
+
+===== 20251229_085153.jpg =====
+|
+|
+ri
+1 8 a
+Aauoyn
+|
+ng
+%00, voneziendeo
+%09 um psjeoy
+Jopalg K0OE
+er e dnoıs
+oz1 08 07  swoH
+a
+| ann .
+TE AauoN
+
+%00, uoneziend
+
+%09 UM p3le
+
+JOoPSA %
+
+suleil 10%
+
+2e ZZEL 4
+
+_— tr 300 Ya Loc =
+
+\ !
+IS
+Ale
+
+===== 20251229_085235.jpg =====
+days ou Juowow sıyy ur Jsıxe joU \uedı
+UdI/df wo
+
+Q))
+
+IA - UoIsIoN Sleul
+SL0z Jsnöny - Aoıyo INWIeH
+
+IE
+
+x 31
+E =UR)
+X 39/5
+x5 Iv/v
+x9 IE
+
+IE ELENE eßooue] Jey:
+:SUIEJL
+
+$006 / 082
+$008 / 059
+$007 / 059
+$007 / 00€
+$008€ / 002
+$0S1 / 001
+
+0v
+snqwnjo9
+uoJduiysem F ®
+
+
+===== 20251229_085238.jpg =====
+us urgsıxejou Aueduıoo e ybu au ©) dejs euo YdO pue dN WON} aoudaseys “Apeaı sı WO Pue S uU9aMJOq 2N0Y zr
+
+Mddl/dr ) wos puey sıaAejd u) areys yoe® 10) 02$ Ked ‘Apeaı sı IIS+eyewo Jo/pue YIS+S uaamjeq ano „ zo;
+%0E
+(1} J
+
+oyıds uSPI09
+
+‚00, | 002
+SIW HAN
+
+-— 0
+
+SıgqoWN
+
+eßooue) Jeud
+
+Jenuag
+
+Aug sesuey
+
+sIn07 IS ®
+
+bi
+
+===== 20251229_085240.jpg =====
+|
+
+UIelL Juaueunod
+
+«00 et *r%
+
+U 7666”
+00% OD
+
+00€ 0oe |
+dO JAN
+
+002° 002
+
+d9 DAN
+
+| oo+,ooe | KLEE
+09+ ,00z  ERERNN
+0€+ /00L %0E %0E H0E
+
+007 Orr 009 009 0587 Aauow |
+el SI 81 ZZ Zz wi aleys|
+= ss, 8 JoAeıd
+
+' 002
+di
+
+002 |
+
+ds
+
+007
+| dN
+002 |
+ND |
+
+m
+
+00€
+JAN
+
+—
+
+ı Sa 08+ / 09+
+) AdI/dN
+
+ousWkieg | 00€
+
+
+===== 20251229_085252.jpg =====
+y zz <> y Zz2= CD B/ 2 \ \
+
+===== 20251229_085255.jpg =====
+©
+m
+1
+®
+Oo
+=
+=)
+=
+F
+
+
+===== 20251229_085258.jpg =====
+Vancouver
+

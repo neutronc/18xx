@@ -1,0 +1,95 @@
+e _Bonusrouten
+
+- 8 Gesellschaften besitzen über den Spielplan verteilte Bonusmarker (siehe obige Tabelle), die be-
+stimmten Städten zugeordnet sind.
+
+Um diese Bonusmarker erstmalig zu aktivieren muss die entsprechende Stadt eine Gleisverbindung
+
+zur Heimatstadt der Gesellschaft besitzen und die Gesellschaft muss mit 1 Lok diese Strecke befahren
+
+(weder die Heimat- noch die Zielstadt muss Endstation sein).
+
+Entweder erhält die Gesellschaft erhält sofort das aufgedruckte Geld in ihr Betriebskapital und der Mar-
+
+ker geht aus dem Spiel.
+
+Alternativ kann sich die Gesellschaft entscheiden den Bonusmarker dauerhaft auf dem Spielpları zu
+
+belassen und so zu drehen dass +30/+60/+100 sichtbar ist. Der Bonus kann sofort (also bereits unmit-
+
+telbar nach der Aktivierung) zum Einfahrergebnis addiert werden. In jeder weiteren OR genügt es
+wenn die entsprechende Stadt Bestandteil einer Route der Gesellschaft ist, dann darf der angegebene
+
+Betrag auf dem Bonusmarker zum Einfahrergebnis addiert werden. Jeder Bonus kann jede OR nur 1x
+
+genutzt werden, auch wenn mehrere Loks die Stadt anfahren sollten. Allerdings können theoretisch bis
+
+zu 3 Boni Bestandteil der Route sein oder auch verschiedene Loks die Bedingungen für verschiedene
+
+Boni erfüllen.
+
+-  ** Die Gesellschaften UP und CPR besitzen spezielle Bonuseigenschaften:
+
+Sobald das gelbe Teil in Salt Lake City gebaut wurde wird von dieser Gesellschaft das Bonuspläfttchen
+nach SLC gelegt (mit +50 für diese Gesellschaft und +30 für die „andere Gesellschaft“). Die Gesell-
+schaften addierten ab sofort wenn SLC von einer oder mehren Loks angefahren wird den entsprechen-
+den Betrag zu ihrem Einfahrergebnis.
+
+- Sobald die UP eine Gleisverbindung von Omaha nach Salt Lake City (SLC) gebaut hat erhalten alle
+Aktionäre je 10% eine Sonderausschüttung von 20$.
+
+- Sobald die CPR eine Gleisverbindung von Sacramento nach Salt Lake City (SLC) gebaut hat erhalten
+alle Aktionäre je 10% eine Sonderausschüttung von 20$.
+
+- Sobald die Strecke von Omaha über SLC nach Sacramento fertiggestellt ist steigt der Kurs der beiden
+Gesellschaften um 1 Feld nach rechts (das ist immer in dem Moment wo auch die zweite Gesellschaft
+den Anschluss nach SLC erreicht hat).
+
+- Immer wenn eine der Gesellschaften eine permanente Lok von der Bank kauft steigt der Kurs der
+entsprechenden Gesellschaft um 1 Feld nach rechts auf der Kurstabelle.
+
+e Direktor
+- Jede Gesellschaft hat einen Direktor. Der Besitzer der Direktoraktie ist Direktor der entsprechenden
+Gesellschaft
+- Der Käufer dieser Aktie legt den Ausgabekurs fest (siehe hierzu auch XIll. Kauf von Aktien).
+- Allein der Direktor entscheidet darüber was eine Gesellschaft macht und was nicht.
+
+e _Direktorwechsel
+
+- Besitzt ein Spieler mehr prozentuale Anteile an einer AG (durch Kauf oder Verkauf) als der Direktor, so
+findet ein Direktorwechsel statt.
+
+- Bei Gleichheit gibt es keinen Direktorwechsel.
+
+- Der Spieler mit dem größten prozentualen Anteil an Aktien ist der neue Direktor. Haben nach einem
+Verkauf des Direktors, mehrere Spieler mehr Anteile, aber gleich viele Anteile, übernimmt der nächste
+Spieler links vom alten Direktor mit den entsprechenden Anteilen den Direktorposten.
+
+- Ein Direktor kann sein Amt nur dann freiwillig weitergeben, wenn er Aktien in den Bankpool verkauft.
+Dazu muss ein Mitspieler mindestens die Anzahl an Aktien seiner Gesellschaft besitzen, die der Direk-
+tor-Aktie entspricht (30% bzw. 20%, nach einem Aktienrückkauf 10%) und der alte Direktor muss Akti-
+en in den Bankpool verkaufen dürfen.
+
+- Beispiel: Spieler A, der Direktor besitzt 40%, davon eine 30% Aktie, Spieler B besitzt 30%, im Bank-
+pool befinden sich30% bzw. 3 Anteile. Spieler A kann jetzt 20% in den Bankpool verkaufen, er tauscht
+zuerst sein 30% Direktorpapier mit Spieler B und erhält dafür 3x10%, jetzt legt er 2x10% in den Bank-
+pool und erhält das entsprechende Geld von der Bank ausbezahlt. Eine weitere Aktie kann Spieler A
+im Moment nicht verkaufen, weil sich bereits 5 Anteile im Bankpool befinden! Achtung, von Gesell-
+schaften mit Akteinrückkauf dürfen sich auch maximal 5 Anteile (25%) im Bankpool befinden.
+
+- Bei einem Direktorwechsel übergibt der alte Direktor seine Direktor-Aktie an den neuen Direktor und
+erhält dafür gleich viele prozentuale Anteile dieser Gesellschaft zurück.
+
+- Der neue Direktor erhält den Besitzbogen mit allen Loks, Bahnhofsmarkern, zurückgekauften Aktien,
+Schuldschein und dem gesamten Betriebskapital, über das die Gesellschaft verfügt.
+
+6. Betriebsrunden (Operationsrunden = OR) .
+« _ Während einer Betriebsrunde handeln nicht die Spieler sondern die Aktiengesellschaften bzw. deren Direk-
+toren.
+
+* _ Reihenfolge innerhalb einer Betriebsrunde :
+- Alle Aktiengesellschaften, die in Betrieb sind (siehe auch XII. Inbetriebnahme einer Aktiengesell-
+schaft) agieren in der Reihenfolge ihrer Kurswerte, der höchste Kurs beginnt.
+>. Befinden sich dabei mehrere Kursmarker auf dem gleichen Feld, beginnt die Gesellschaft deren Mar-
+ker oben liegt.
+

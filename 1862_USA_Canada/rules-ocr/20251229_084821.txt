@@ -1,0 +1,97 @@
+- Die Tatsache, dass ein Spieler verkauft oder k iert i i
+€ he, auft garantiert ihm, dass er zumind. i i
+Möglichkeit zum Verkaufen oder Kaufen von Aktien bekommt. rate:
+
+- Se Bi einer Aktiengesellschaft mindestens 60% erstmalig gekauft worden, geht die Gesellschaft in
+
+Monopolgebühren
+
+Besitzt ein Spieler bereits 60% einer Gesellschaft muss er für jedes weitere Papier das er von dieser
+Gesellschaft erwirbt, zusätzlich zum normalen Kaufpreis, 20% Monopolgebühren (aufgerundet) an
+die Bank bezahlen (beim Kauf von Anteilen einer Gesellschaft mit Aktienrückkauf sind nie Monopolge-
+bühren zu zahlen da sich insgesamt nur noch 50% in Spielerhand befinden).
+
+Aktienlimit/Papierlimit
+- Kein Spieler darf mehr Aktien und Privatpapiere besitzen, als es das Papierlimit erlaubt.
+
+- Spieler 3 4 5 6 7
+Papierlimit 27 22 18 15 13
+
+Ein Spieler kann bis zu 100% einer Gesellschaft besitzen (Monopolgebühren siehe oben)
+Sollte ein Spieler durch den Verlust der Direktoraktie oder durch einen Aktienrückkauf das Papierlimit
+
+verein haben, so muss er, sobald er in der Aktienrunde an der Reihe ist, entsprechend Aktien
+verkaufen.
+
+Inbetriebnahme einer Aktiengesellschaft
+
+- Sobald die Direktoraktie gekauft wird, legt der Käufer den Ausgabekurs der Gesellschaft fest (mit den
+Privatpapieren vergebene Aktien sind nun handelbar). Der entsprechende Marker wird auf das Feld
+
+Ausgabekurse (auf der Aktienkurstafel) gelegt.
+
+Sobald erstmalig 60% einer Gesellschaft von der Bank gekauft wurden, geht diese in Betrieb. Der Di-
+
+rektor erhält den entsprechenden Besitzbogen, den Ausgabekurs x 10 als Betriebskapital und alle
+
+Marker der Gesellschaft.
+
+- Ein weiterer Marker wird auf eine der entsprechend markierten Startpositionen auf der Aktienkurstafel
+gelegt. Ist das Feld schon von anderen Markern belegt, wird der neue Marker unter diese geschoben.
+
+- Ein Bahnhofsmarker wird auf den Heimatbahnhof der Gesellschaft gelegt. Dies ist die erste Aktion ei-
+ner neu eröffneten Gesellschaft in ihrer ersten Betriebsrunde.
+
+- _ Das Betriebskapital wird auf das Besitzblatt gelegt (Betriebskapital = Ausgabekurs x 10).
+
+Verkauf von Aktien
+
+- Nur Aktien können verkauft werden.
+
+- Der Direktor einer Gesellschaft darf keine Aktien dieser Gesellschaft verkaufen solange sie Schulden
+hat (Schulden sind nur durch einen Aktienrückkauf möglich).
+
+- Der Direktor einer Gesellschaft darf keine Aktien dieser Gesellschaft verkaufen wenn sie keine Lok be-
+sitzt.
+
+-  Privatbahnen sind unverkäuflich und verbleiben beim Spieler bis sie geschlossen werden.
+
+- Eine vom Spieler verkaufte Aktie kommt in den Bankpool und kann von anderen Spielern wieder ge-
+kauft werden.
+
+- Der Verkäufer erhält für alle Aktien, die er von Gesellschaften verkauft, die bereits agiert haben, den
+Kurs, der vor dem Verkauf gültig war von der Bank ausbezahlt.
+
+- Der Verkäufer erhält für alle Aktien, die er von Gesellschaften verkauft, die noch nicht in einer Be-
+triebsrunde agiert haben, den Kurs, der nach dem Verkauf gültig ist von der Bank ausbezahlt.
+
+- Während seines Spielzugs in einer Aktienrunde kann ein Spieler eine beliebige Anzahl Aktien verkau-
+fen, mit folgenden Ausnahmen:
+= Die 1. Aktienrunde des Spiels läuft.
+=» Es befinden sich bereits 5 Anteile einer Gesellschaft im Bankpool (50% bzw. 25%).
+= Von einer Gesellschaft ist die Direktor-Aktie noch nicht gekauft worden und somit noch kein Kurs
+
+vorhanden.
+
+= Eine Direktor-Aktie soll an den Bankpool verkauft werden (siehe hierzu V. Direktorwechsel).
+
+Aktienkursveränderung durch Verkauf
+
+- Je Verkaufsaktion von beliebig vielen Aktien einer Gesellschaft wird der Kursmarker um 1 Zeile nach
+unten gerückt. Beim Verkauf einer einzelnen 5% Aktie bleibt der Kurs unverändert! Ist das Feld
+schon von anderen Markern belegt, wird der neue Marker unter diese geschoben.
+
+- Diese Aktienkursveränderung wird bei bereits agierenden Gesellschaften nach dem Verkauf vorge-
+nommen. Man bekommt also den Kurs der vor dem Verkauf gültig war.
+
+- Diese Aktienkursveränderung wird bei Gesellschaften die noch nicht agiert haben vor dem Verkauf
+vorgenommen. Man bekommt also den neuen bereits erniedrigten Kurs ausbezahlt.
+
+- Sollten mehrere Spieler oder ein Spieler in mehreren seiner Spielzüge Aktien einer Gesellschaft ver-
+
+kaufen, so wird der Kursmarker jedes mal nach unten bewegt. ;
+
+Sollte der Kursmarker einer Gesellschaft den untersten Rand einer Spalte erreicht haben, so wird er
+
+bei weiteren Verkäufen nicht weiterbewegt.
+

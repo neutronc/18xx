@@ -1,0 +1,107 @@
+Doch sehen wir zuerst einmal was man alles erworben hat.
+
+=
+—
+
+SRNANPRUNDT
+
+13.
+*abweichend von den normalen Regeln darf die CP in ihrem allerersten Bauzug bis zu 4 gelbe Gleisteile in Kanada legen!
+
+Allgemeines Nr. Name Preis Dividende
+Die Privatbahnen P1 Butterfield Overland Mail 20 5
+
+P2 Toronto Steamship Company 50 10
+
+pP3 Bahnhoflizenz? 75 15
+
+P4 Rocky Mountain Company 100 20
+
+P5 Pacific Steamship Company 140 25
+
+P6 First New York Steamship C. 180 30
+
+P7 Sacramento - Omaha Company 220 35/15
+
+P8 New Haven Steamship Company 270 40
+
+Besonderheiten
+
+Allgemeines
+
+Gruppe
+. Kürzel Name Direktor Heimat Bahnhöfe Bonus
+NYH New York New Haven 1 / 30% New York 4 300/200/100
+NYC New York Central 1 130% New York 4 300/200/100
+CP” Canadian Pacific 1/30% Montreal 4 300/200/100
+CPR Central Pacific Railroad 2/20% Sacramento 4 5
+UP Union Pacific 21 20% Omaha 4 ag:
+ATS Atchison Topeka&SFe 2/20% Chicago 4 200/100
+SP Southern Pacific 2 120% New Orleans 4 200/100
+NP Northern Pacific 31/20% Minneapolis 4 200/100
+CN Canadian National 3/20% Winnipeg 4 200/100
+‚. WP Western Pacific 3/20% San Francisco E 200/100
+. ORN Oregon Railroad & Nav. 3/30% Seattle 4 _
+TP Texas Pacific 3/30% Dallas 4 E=
+GMO Gulf Mobile & Ohio 31/30% Mobile 4 _
+
+4. Privatbahnen
+
+Diese Privatbahnen sind Papiere mit festem Einkommen, welches dem Besitzer zu Beginn jeder Be-
+triebsrunde von der Bank ausbezahlt wird.
+
+Sie legen (in der Regel) weder Gleisplättchen noch besitzen und betreiben sie Loks.
+
+Privatbahnen sind unverkäuflich.
+
+Privatbahnen sind am Ende des Spiels wertlos.
+
+Privatbahnen können jederzeit freiwillig geschlossen werden (auch in der Aktienrunde).
+
+Privatbahnen schließen durch den Einsatz ihrer Sondereigenschaften oder wie nachfolgend beschrie-
+ben.
+
+Der Besitzer der P1 (BOM) hat außer den festen Einnahmen keine weiteren Vorteile.
+
+Der Besitzer der P2 (TOR) kann jederzeit (auch in der Aktienrunde) das spezielle Gleisteil „Toronto“ le-
+gen (auch vor der grauen Phase). Mit dieser Aktion wird die 2 geschlossen. Dies ist auch die einzige
+Möglichkeit das Privatpapier 2 freiwillig zu schließen.
+
+Der Besitzer der P3 (BHL?) darf
+
+Der Besitzer der P4 (RMC) kann, wenn er als Direktor einer Aktiengesellschaft in einer Betriebsrunde
+agiert, ein gelbes Gleisteil zusätzlich und falls kostenpflichtig um bis zu 80$ billiger bauen. Mit dieser
+Aktion wird P4 geschlossen.
+
+Der Besitzer der P5 (PSC) erhält eine 10% Aktie der WP. Die P5 wird geschlossen sobald die WP zum
+ersten Mal Dividende ausbezahlt.
+
+Der Besitzer der P6 (FNY) erhält zwei 10% Aktien der NYC. Die P6 wird geschlossen sobald die NYC
+zum ersten Mal Dividende ausbezahlt.
+
+Der Besitzer der P7 (SOC) erhält eine 10% Aktie der CPR und eine 10% Aktie der UP. Ist eine von bei-
+den Gesellschaften eröffnet, reduziert sich die Ausschüttung auf 15$. Die P7 wird geschlossen sobald
+beide Gesellschaften eröffnet wurden.
+
+Der Besitzer der P8 (NHSC) erhält die 30% Direktor-Aktie der NYH. (Der Direktor muss sofort den
+Ausgabekurs für weitere NYH Aktien festlegen, in der Regel wird dieser Kurs 100 sein). Die P8 wird
+
+geschlossen sobald die NYH eröffnet wurde (unter Umständen ohne jemals Privateinnahmen ausbe-
+zahlt zu haben).
+
+5. Aktiengesellschaften
+
+Mit einer Aktie erwirbt ein Spieler prozentuale Anteile an einer Aktiengesellschaft.
+
+Die erste Aktie die von einer Gesellschaft verkauft wird ist immer die Direktor-Aktie.
+
+Der Käufer dieser Aktie legt den Ausgabekurs fest (siehe auch XIIl. Kauf von Aktien).
+
+Der Inhaber einer Aktie erhält während der Betriebsrunden Dividende ausbezahlt, sofern der Direktor
+nicht beschließt, dass die Gesellschaft einspart.
+
+Aktien können in den Bankpool verkauft werden.
+
+Am Spiel beteiligen sich folgende Aktiengesellschaften, die in 3 Gruppen nach und nach ins Spiel kom-
+men:
+

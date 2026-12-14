@@ -1,0 +1,96 @@
+10. Aktienrückkauf
+Allgemeines
+
+- Diese Aktion ist die einzige Möglichkeit, um Geld in die Gesellschaft zu bekommen ohne dem Kurs
+(durch einsparen) zu schaden, jedoch schlecht im Hinblick auf das Papierlimit der Spieler
+Die Gesellschaft kauft 50% eigene Aktien zum aktuellen Kurs zurück,
+
+Sie kauft von jedem Anteil genau die Hälfte.
+
+- Zu diesem Zweck darf die Gesellschaft einen Schuldschein aufnehmen, der spätestens am Ende des
+Spiels zurückzuzahlen ist.
+
+- Der maximal mögliche Schuldschein ist die für den Aktienrückkauf benötigte Summe, aufgerundet auf
+volle 100$. Bereits vorhandenes Betriebskapital kann, muss hierfür aber nicht verwendet werden.
+
+- Solange eine Gesellschaft mit einem Schuldschein belastet ist darf der Direktor keine Aktien
+dieser Gesellschaft verkaufen!
+
+Abwicklung
+
+Der Besitzer einer 10% Aktie erhält eine 5% Aktie sowie den Wert der restlichen 5% in Bar von der Ge-
+
+sellschaft ausbezahlt. Genauso wird mit Bank- und Bankpool-Aktien verfahren, hier erhält die Bank das
+
+entsprechende Geld von der Gesellschaft.
+
+Der Besitzer der 30% Direktor-Aktie erhält eine 10% Direktor-Aktie und eine 5% Aktie sowie den Wert
+
+der restlichen 15% in Bar von der Gesellschaft ausbezahlt.
+
+- Der Besitzer der 20% Direktor-Aktie erhält eine 10% Direktor-Aktie sowie den Wert der restlichen 10%
+in Bar von der Gesellschaft ausbezahlt.
+
+- Man kann maximal den für den Aktienrückkauf benötigten Kredit (Auszahlung) aufnehmen, unabhän-
+gig davon wie viel Geld sich in der Gesellschaft befindet.
+
+- Ist die genaue Summe nicht erhältlich, kann der nächsthöhere Betrag in Anspruch genommen werden.
+
+- Die Kredite sind unbegrenzt erhältlich und nicht durch das beiliegende Material beschränkt.
+
+- Eventuell übrigbleibendes Geld geht in das Betriebskapital der Gesellschaft über.
+
+- Der entsprechende Schuldschein wird auf das Gesellschaftsblatt gelegt.
+
+- Hat die Gesellschaft am Ende des Spiels zu wenig Geld, um den Schuldschein zu bezahlen, so haftet
+der Direktor mit seinem Privatvermögen (erst Geld, dann Aktien).
+
+- Die Gesellschaft besitzt nun 50% der Aktien und erhält dafür ab sofort, falls die Gesellschaft ausschüt-
+tet, die Dividende ins Betriebskapital ausbezahlt.
+
+- Die entsprechende 50 % Aktie wird auf das Gesellschaftsblatt gelegt.
+
+- Die alten Aktien (30%, 20%, 10%) werden für das weitere Spiel nicht mehr benötigt.
+
+- _ Fürden Direktor reduziert sich das Aktienlimit um 1 Platz, um dies anzuzeigen nimmt er sich eins der
+Papiere „Aktienrückkauf‘ mit 0 Dividende. Dieses Papier verbleibt bei diesem Spieler auch für den Fall
+dass sich der Direktor ändert.
+
+Beispiel
+Gesellschaft XY entschließt sich in einer Betriebsrunde einen Aktienrückkauf durchzuführen. Der Kurs der
+Gesellschaft ist 110$. Die Aktien sind wie folgt verteilt:
+
+- Spieler A 30% Direktor + 10% (2 Papiere = 40%)
+- Spieler B 10% + 10% (2 Papiere = 20%)
+- Spieler C 10% (1 Papier = 10%)
+- Bank 10% (1 Papier = 10%)
+-  Bankpool 10% + 10% (2 Papiere = 20%)
+
+- Die Gesellschaft benötigt 550$ für den Aktienrückkauf. i i
+
+- Zu diesem Zweck darf sie nun einen Kredit in Höhe von bis zu 600$ aufnehmen. Sind bereits alle bei-
+liegenden 600$ Schuldscheine vergeben, so nimmt sich die Gesellschaft z.B. den 500$ und den 100$
+Schuldschein. Ä
+
+- Die für den Aktienrückkauf nicht benötigten 50$ gehen in das Betriebskapital der Gesellschaft.
+
+- Die Gesellschaft legt nun den Schuldschein über 600$ (den sie spätestens am Spielende zurückzah-
+len muss) und die 50% Aktie (für die sie ab sofort Dividende erhält) auf ihr Gesellschaftsblatt.
+
+- Den Schuldschein kann die Gesellschaft in ihrem Zug in einer OR zurückbezahlen. Ab sofort kann der
+Direktor in den folgenden Aktienrunden wieder Aktien dieser Gesellschaft verkaufen.
+
+Nach dem Aktienrückkauf sind die Aktien wie folgt verteilt:
+
+i 10% Direktor + 5% +5% (2 Papiere= 20%) + 220$
+- er 5% + 5% (1 Papiere = 10%) + 110%
+- Spieler C 5% (0,5 Papier = 5%) + 55$ ER
+-„ : Bank 5% (0,5 Papier = 5%) + 55$ (in die Bank)
+-  Bankpool 5% + 5% (1 Papiere = 10%) + 110% (in die Bank)
+- Gesellschaft 50% (1 Papier =50%) + 600% Schuldschein
+
++ 50$ Betriebskapital
+i ] ] ierlimii ] te 5% Papier einen
+*5% re belegen einen halben Platz im Papierlimit, das heißt dass das erste 5%
+en act ein weiteres 5% Papier erwerben kann ohne das Papierlimit zu belasten.
+
